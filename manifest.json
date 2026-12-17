@@ -1,0 +1,16 @@
+{
+  "name": "Squadron Boldface Evaluation Suite",
+  "short_name": "Boldface Suite",
+  "description": "Platform Briefing, Evaluasi Bold Face, Limitations, Flashcard SRS & Emergency Speed Drill untuk 8 Armada Penerbangan.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d110f",
+  "theme_color": "#0d110f",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='32' fill='%230d110f'/><rect x='12' y='12' width='168' height='168' rx='24' fill='none' stroke='%23d99b26' stroke-width='6'/><path d='M96 42L110 86L152 98L152 110L110 104L110 134L126 144L126 152L96 146L66 152L66 144L82 134L82 104L40 110L40 98L82 86Z' fill='%23f5b841'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

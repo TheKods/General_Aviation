@@ -1,0 +1,3972 @@
+{
+  "aircraft": "BELL 412 EP",
+  "title": "BOLD FACE LIMITATION & EMERGENCY BELL 412 EP",
+  "sourceDocument": "bold face bell 412 EP.pdf",
+  "description": "Limitation 106 item lengkap, Indicator limitation ranges, dan Emergency Procedures Bell 412 EP",
+  "totalQuestions": 122,
+  "questions": [
+    {
+      "id": "B412-LIM-001",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "FLIGHT CREW",
+      "questionType": "fill-blank",
+      "question": "1. Minimum flight crew",
+      "answer": "1 pilot who shall operate helicopter on right crew seat",
+      "acceptedAnswers": [
+        "1 pilot who shall operate helicopter on right crew seat",
+        "1 pilot",
+        "1 pilot on right crew seat",
+        "1"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-002",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "GROSS WEIGHT",
+      "questionType": "fill-blank",
+      "question": "2. Maximum gross weight for take off and landing",
+      "answer": "11.900 Lbs",
+      "acceptedAnswers": [
+        "11.900",
+        "11900",
+        "11,900",
+        "11.900 Lbs",
+        "11900 lbs"
+      ],
+      "unit": "Lbs",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-003",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "GROSS WEIGHT",
+      "questionType": "fill-blank",
+      "question": "3. Minimum gross weight for flight",
+      "answer": "6400 Lbs",
+      "acceptedAnswers": [
+        "6400",
+        "6.400",
+        "6400 Lbs",
+        "6400 lbs"
+      ],
+      "unit": "Lbs",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-004",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "GROSS WEIGHT",
+      "questionType": "fill-blank",
+      "question": "4. Minimum combined crew weight at fuselage station 47.0",
+      "answer": "170 Lbs",
+      "acceptedAnswers": [
+        "170",
+        "170 Lbs",
+        "170 lbs"
+      ],
+      "unit": "Lbs",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-005",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "CARGO",
+      "questionType": "fill-blank",
+      "question": "5. Max allowable deck loading",
+      "answer": "100 lbs/ft2",
+      "acceptedAnswers": [
+        "100",
+        "100 lbs/ft2",
+        "100 lbs/sq ft",
+        "100 lb/ft2"
+      ],
+      "unit": "lbs/ft2",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-006",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "CARGO",
+      "questionType": "fill-blank",
+      "question": "6. Cargo deck tiedown fitting capacity",
+      "answer": "a. Vertical 1250 lbs | b. Horizontal 500 lbs",
+      "acceptedAnswers": [
+        "1250 lbs, 500 lbs",
+        "1250, 500"
+      ],
+      "unit": "lbs",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 2,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "Vertical",
+          "answer": "1250 lbs",
+          "acceptedAnswers": [
+            "1250",
+            "1.250",
+            "1250 lbs",
+            "1250lbs",
+            "1,250"
+          ],
+          "unit": "lbs",
+          "placeholder": "Kapasitas vertikal..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "Horizontal",
+          "answer": "500 lbs",
+          "acceptedAnswers": [
+            "500",
+            "500 lbs",
+            "500lbs"
+          ],
+          "unit": "lbs",
+          "placeholder": "Kapasitas horizontal..."
+        }
+      ]
+    },
+    {
+      "id": "B412-LIM-007",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "CARGO",
+      "questionType": "fill-blank",
+      "question": "7. Baggage compartment load limit (not to exceed 100 lbs/ft2)",
+      "answer": "400 lbs",
+      "acceptedAnswers": [
+        "400",
+        "400 lbs",
+        "400lbs"
+      ],
+      "unit": "lbs",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-008",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "CENTER OF GRAVITY",
+      "questionType": "fill-blank",
+      "question": "8. Longitudinal center of gravity limits vary from station",
+      "answer": "130 to 144",
+      "acceptedAnswers": [
+        "130 to 144",
+        "130 - 144",
+        "130-144",
+        "130 sampai 144"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-009",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "CENTER OF GRAVITY",
+      "questionType": "fill-blank",
+      "question": "9. Lateral center of gravity (left and right)",
+      "answer": "4.5 inch",
+      "acceptedAnswers": [
+        "4.5",
+        "4,5",
+        "4.5 inch",
+        "4.5 in",
+        "4,5 inch"
+      ],
+      "unit": "inch",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-010",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "10. Minimum IFR airspeed",
+      "answer": "60 KIAS",
+      "acceptedAnswers": [
+        "60",
+        "60 KIAS",
+        "60 kias",
+        "60 kts",
+        "60 knots"
+      ],
+      "unit": "KIAS",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-011",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "11. Basic Vne from sea level to 3000 ft (DA) at all gross weight",
+      "answer": "140 KIAS",
+      "acceptedAnswers": [
+        "140",
+        "140 KIAS",
+        "140 kias",
+        "140 kts",
+        "140 knots"
+      ],
+      "unit": "KIAS",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-012",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "12. Vne with only one autopilot engage",
+      "answer": "115 KIAS",
+      "acceptedAnswers": [
+        "115",
+        "115 KIAS",
+        "115 kias",
+        "115 kts"
+      ],
+      "unit": "KIAS",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-013",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "13. Maximum airspeed when operating above 81% mast torque",
+      "answer": "105 KIAS",
+      "acceptedAnswers": [
+        "105",
+        "105 KIAS",
+        "105 kias",
+        "105 kts"
+      ],
+      "unit": "KIAS",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-014",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "14. Vne for steady state autorotation",
+      "answer": "a. At or below 10.000 ft pressure altitude 105 KIAS | b. Above 10.000 ft pressure altitude 80 KIAS",
+      "acceptedAnswers": [
+        "105 KIAS, 80 KIAS",
+        "105, 80"
+      ],
+      "unit": "KIAS",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 2,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "At or below 10.000 ft pressure altitude",
+          "answer": "105 KIAS",
+          "acceptedAnswers": [
+            "105",
+            "105 KIAS",
+            "105 kias",
+            "105 kts"
+          ],
+          "unit": "KIAS",
+          "placeholder": "Vne <= 10.000 ft..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "Above 10.000 ft pressure altitude",
+          "answer": "80 KIAS",
+          "acceptedAnswers": [
+            "80",
+            "80 KIAS",
+            "80 kias",
+            "80 kts"
+          ],
+          "unit": "KIAS",
+          "placeholder": "Vne > 10.000 ft..."
+        }
+      ]
+    },
+    {
+      "id": "B412-LIM-015",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "15. Vne with cargo doors opened asymmetrically",
+      "answer": "80 KIAS",
+      "acceptedAnswers": [
+        "80",
+        "80 KIAS",
+        "80 kias",
+        "80 kts"
+      ],
+      "unit": "KIAS",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-016",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "16. Vne with cargo doors in transit or in an unlocked position",
+      "answer": "60 KIAS",
+      "acceptedAnswers": [
+        "60",
+        "60 KIAS",
+        "60 kias",
+        "60 kts"
+      ],
+      "unit": "KIAS",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-017",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "17. Vne with symmetrically doors open or removed with Bell Helicopter installed energy attenuating passenger seats",
+      "answer": "60 KIAS",
+      "acceptedAnswers": [
+        "60",
+        "60 KIAS",
+        "60 kias",
+        "60 kts"
+      ],
+      "unit": "KIAS",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-018",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "18. Vne with symmetrically doors open or removed with Bell Helicopter Installed Blanket Interior/deluxe interior",
+      "answer": "100 KIAS",
+      "acceptedAnswers": [
+        "100",
+        "100 KIAS",
+        "100 kias",
+        "100 kts"
+      ],
+      "unit": "KIAS",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-019",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "19. Maximum allowable air speed for sideward or rearward flight at or below 3.000 feet HD",
+      "answer": "35 Knots",
+      "acceptedAnswers": [
+        "35",
+        "35 Knots",
+        "35 knots",
+        "35 kts"
+      ],
+      "unit": "Knots",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-020",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "20. Maximum allowable tailwind and crosswind or bellow 3.000 feet HD",
+      "answer": "35 Knots",
+      "acceptedAnswers": [
+        "35",
+        "35 Knots",
+        "35 knots",
+        "35 kts"
+      ],
+      "unit": "Knots",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-021",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "21. Maximum operating pressure altitude",
+      "answer": "20.000 Ft",
+      "acceptedAnswers": [
+        "20.000",
+        "20000",
+        "20,000",
+        "20.000 Ft",
+        "20000 ft"
+      ],
+      "unit": "Ft",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-022",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AIR SPEED",
+      "questionType": "fill-blank",
+      "question": "22. Maximum density altitude for take off, landing, and in-ground effect Maneuvers",
+      "answer": "14.000 Ft",
+      "acceptedAnswers": [
+        "14.000",
+        "14000",
+        "14,000",
+        "14.000 Ft",
+        "14000 ft"
+      ],
+      "unit": "Ft",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-023",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "CLIMB/DESCENT",
+      "questionType": "fill-blank",
+      "question": "23. Maximum IFR rate of climb or descent",
+      "answer": "1000 ft/min",
+      "acceptedAnswers": [
+        "1000",
+        "1.000",
+        "1000 ft/min",
+        "1000 fpm",
+        "1000ft/min"
+      ],
+      "unit": "ft/min",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-024",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "CLIMB/DESCENT",
+      "questionType": "fill-blank",
+      "question": "24. Maximum IFR approach slope",
+      "answer": "5 degrees",
+      "acceptedAnswers": [
+        "5",
+        "5 degrees",
+        "5 deg",
+        "5°",
+        "5 degree"
+      ],
+      "unit": "degrees",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-025",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "SLOPE LANDING",
+      "questionType": "fill-blank",
+      "question": "25. Forward/nose down",
+      "answer": "4 degrees",
+      "acceptedAnswers": [
+        "4",
+        "4 degrees",
+        "4 deg",
+        "4°"
+      ],
+      "unit": "degrees",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-026",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "SLOPE LANDING",
+      "questionType": "fill-blank",
+      "question": "26. Rearward/nose up",
+      "answer": "4 degrees",
+      "acceptedAnswers": [
+        "4",
+        "4 degrees",
+        "4 deg",
+        "4°"
+      ],
+      "unit": "degrees",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-027",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "SLOPE LANDING",
+      "questionType": "fill-blank",
+      "question": "27. Leftside slope",
+      "answer": "10 degrees",
+      "acceptedAnswers": [
+        "10",
+        "10 degrees",
+        "10 deg",
+        "10°"
+      ],
+      "unit": "degrees",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-028",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "SLOPE LANDING",
+      "questionType": "fill-blank",
+      "question": "28. Rightside slope",
+      "answer": "10 degrees",
+      "acceptedAnswers": [
+        "10",
+        "10 degrees",
+        "10 deg",
+        "10°"
+      ],
+      "unit": "degrees",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 16,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-029",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "MANEUVERING",
+      "questionType": "fill-blank",
+      "question": "29. Max angle of bank",
+      "answer": "50 degress",
+      "acceptedAnswers": [
+        "50",
+        "50 degrees",
+        "50 degress",
+        "50 deg",
+        "50°"
+      ],
+      "unit": "degress",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-030",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "MANEUVERING",
+      "questionType": "fill-blank",
+      "question": "30. Max nose up",
+      "answer": "30 degress",
+      "acceptedAnswers": [
+        "30",
+        "30 degrees",
+        "30 degress",
+        "30 deg",
+        "30°"
+      ],
+      "unit": "degress",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-031",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "MANEUVERING",
+      "questionType": "fill-blank",
+      "question": "31. Max nose down",
+      "answer": "15 degress",
+      "acceptedAnswers": [
+        "15",
+        "15 degrees",
+        "15 degress",
+        "15 deg",
+        "15°"
+      ],
+      "unit": "degress",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-032",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AMBIENT AIR TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "32. Maximum sea level ambient temperature for operation",
+      "answer": "51.7 °C/ 125 °F",
+      "acceptedAnswers": [
+        "51.7 °C/ 125 °F",
+        "51.7 / 125",
+        "51.7 C / 125 F",
+        "51.7",
+        "51,7"
+      ],
+      "unit": "°C/ °F",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-033",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AMBIENT AIR TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "33. Minimum ambient temperature for operation at all altitudes",
+      "answer": "-40 °C/ -40 °F",
+      "acceptedAnswers": [
+        "-40 °C/ -40 °F",
+        "-40 / -40",
+        "-40 C / -40 F",
+        "-40"
+      ],
+      "unit": "°C/ °F",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-034",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "BATTERY",
+      "questionType": "fill-blank",
+      "question": "34. Maximum battery temperature",
+      "answer": "62.8 °C/ 145 °F",
+      "acceptedAnswers": [
+        "62.8 °C/ 145 °F",
+        "62.8 / 145",
+        "62.8",
+        "62,8",
+        "62.8 C"
+      ],
+      "unit": "°C/ °F",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-035",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "BATTERY",
+      "questionType": "fill-blank",
+      "question": "35. Minimum ambient temperature for battery start when battery and helicopter have been cold soaked",
+      "answer": "-25 °C/ -13 °F",
+      "acceptedAnswers": [
+        "-25 °C/ -13 °F",
+        "-25 / -13",
+        "-25",
+        "-25 C"
+      ],
+      "unit": "°C/ °F",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-036",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "GENERATOR",
+      "questionType": "fill-blank",
+      "question": "36. Continuous Operation",
+      "answer": "0 to 75 amps",
+      "acceptedAnswers": [
+        "0 to 75",
+        "0 - 75",
+        "0-75",
+        "0 sampai 75",
+        "0 to 75 amps"
+      ],
+      "unit": "amps",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-037",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "GENERATOR",
+      "questionType": "fill-blank",
+      "question": "37. Caution",
+      "answer": "75 to 150 amps",
+      "acceptedAnswers": [
+        "75 to 150",
+        "75 - 150",
+        "75-150",
+        "75 sampai 150",
+        "75 to 150 amps"
+      ],
+      "unit": "amps",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-038",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "GENERATOR",
+      "questionType": "fill-blank",
+      "question": "38. Maximum Continuous",
+      "answer": "150 amps (each)",
+      "acceptedAnswers": [
+        "150",
+        "150 amps",
+        "150 amps (each)",
+        "150 each"
+      ],
+      "unit": "amps",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-039",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE STARTER",
+      "questionType": "fill-blank",
+      "question": "39. Engine Starter Cycle 1 (ON)",
+      "answer": "30 second ON",
+      "acceptedAnswers": [
+        "30",
+        "30 second",
+        "30 second ON",
+        "30 sec on",
+        "30 detik on",
+        "30s on"
+      ],
+      "unit": "second ON",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-040",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE STARTER",
+      "questionType": "fill-blank",
+      "question": "40. Engine Starter Cycle 1 (OFF)",
+      "answer": "60 second OFF",
+      "acceptedAnswers": [
+        "60",
+        "60 second",
+        "60 second OFF",
+        "60 sec off",
+        "60 detik off",
+        "60s off"
+      ],
+      "unit": "second OFF",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-041",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE STARTER",
+      "questionType": "fill-blank",
+      "question": "41. Engine Starter Cycle 2 (ON)",
+      "answer": "30 second ON",
+      "acceptedAnswers": [
+        "30",
+        "30 second",
+        "30 second ON",
+        "30 sec on",
+        "30 detik on",
+        "30s on"
+      ],
+      "unit": "second ON",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-042",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE STARTER",
+      "questionType": "fill-blank",
+      "question": "42. Engine Starter Cycle 2 (OFF)",
+      "answer": "5 minutes OFF",
+      "acceptedAnswers": [
+        "5",
+        "5 minutes",
+        "5 minutes OFF",
+        "5 min off",
+        "5 menit off"
+      ],
+      "unit": "minutes OFF",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-043",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE STARTER",
+      "questionType": "fill-blank",
+      "question": "43. Engine Starter Cycle 3 (ON)",
+      "answer": "30 second ON",
+      "acceptedAnswers": [
+        "30",
+        "30 second",
+        "30 second ON",
+        "30 sec on",
+        "30 detik on",
+        "30s on"
+      ],
+      "unit": "second ON",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-044",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE STARTER",
+      "questionType": "fill-blank",
+      "question": "44. Engine Starter Cycle 3 (OFF)",
+      "answer": "15 minutes OFF",
+      "acceptedAnswers": [
+        "15",
+        "15 minutes",
+        "15 minutes OFF",
+        "15 min off",
+        "15 menit off"
+      ],
+      "unit": "minutes OFF",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-045",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "GROUND POWER STARTS",
+      "questionType": "fill-blank",
+      "question": "45. 28 VDC ground power units for starting shall be limited to",
+      "answer": "1000 amps max",
+      "acceptedAnswers": [
+        "1000",
+        "1.000",
+        "1000 amps",
+        "1000 amps max",
+        "1000A"
+      ],
+      "unit": "amps max",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-046",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "GAS PRODUCER RPM (N1)",
+      "questionType": "fill-blank",
+      "question": "46. Twin Engine Operation",
+      "answer": "a. Continuous operation 61 to 103.1 % | b. Maximum continuous 103.1 % | c. Maximum for take off 103.1 %",
+      "acceptedAnswers": [
+        "61 to 103.1 %, 103.1 %, 103.1 %",
+        "61-103.1, 103.1, 103.1"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 3,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "Continuous operation",
+          "answer": "61 to 103.1 %",
+          "acceptedAnswers": [
+            "61 to 103.1",
+            "61 - 103.1",
+            "61-103.1",
+            "61 sampai 103.1"
+          ],
+          "unit": "%",
+          "placeholder": "N1 kontinu..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "Maximum continuous",
+          "answer": "103.1 %",
+          "acceptedAnswers": [
+            "103.1",
+            "103.1 %",
+            "103,1"
+          ],
+          "unit": "%",
+          "placeholder": "N1 max kontinu..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "Maximum for take off",
+          "answer": "103.1 %",
+          "acceptedAnswers": [
+            "103.1",
+            "103.1 %",
+            "103,1"
+          ],
+          "unit": "%",
+          "placeholder": "N1 max takeoff..."
+        }
+      ]
+    },
+    {
+      "id": "B412-LIM-047",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "GAS PRODUCER RPM (N1)",
+      "questionType": "fill-blank",
+      "question": "47. One Engine Inoperative (OEI)",
+      "answer": "a. Continuous OEI 103.1 to 103.7 % | b. 2 1/2 Minutes OEI 103.7 to 109.2 % | c. Maximum OEI 109.2 %",
+      "acceptedAnswers": [
+        "103.1 to 103.7, 103.7 to 109.2, 109.2"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 3,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "Continuous OEI",
+          "answer": "103.1 to 103.7 %",
+          "acceptedAnswers": [
+            "103.1 to 103.7",
+            "103.1 - 103.7",
+            "103.1-103.7",
+            "103.1 sampai 103.7"
+          ],
+          "unit": "%",
+          "placeholder": "N1 kontinu OEI..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "2 1/2 Minutes OEI",
+          "answer": "103.7 to 109.2 %",
+          "acceptedAnswers": [
+            "103.7 to 109.2",
+            "103.7 - 109.2",
+            "103.7-109.2",
+            "103.7 sampai 109.2"
+          ],
+          "unit": "%",
+          "placeholder": "N1 2.5 min OEI..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "Maximum OEI",
+          "answer": "109.2 %",
+          "acceptedAnswers": [
+            "109.2",
+            "109.2 %",
+            "109,2"
+          ],
+          "unit": "%",
+          "placeholder": "N1 max OEI..."
+        }
+      ]
+    },
+    {
+      "id": "B412-LIM-048",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "POWER TURBINE RPM (N2)",
+      "questionType": "fill-blank",
+      "question": "48. Minimum in cruise at or below 6000 ft HD",
+      "answer": "97 %",
+      "acceptedAnswers": [
+        "97",
+        "97 %",
+        "97%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-049",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "POWER TURBINE RPM (N2)",
+      "questionType": "fill-blank",
+      "question": "49. Min for hover, take off and climb",
+      "answer": "100 %",
+      "acceptedAnswers": [
+        "100",
+        "100 %",
+        "100%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-050",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "POWER TURBINE RPM (N2)",
+      "questionType": "fill-blank",
+      "question": "50. Min in cruise above 6000 ft HD",
+      "answer": "100 %",
+      "acceptedAnswers": [
+        "100",
+        "100 %",
+        "100%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-051",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "POWER TURBINE RPM (N2)",
+      "questionType": "fill-blank",
+      "question": "51. Operation with ENG torque at or below 30%",
+      "answer": "100 to 104.5 %",
+      "acceptedAnswers": [
+        "100 to 104.5",
+        "100 - 104.5",
+        "100-104.5",
+        "100 sampai 104.5",
+        "100 to 104.5 %"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-052",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "POWER TURBINE RPM (N2)",
+      "questionType": "fill-blank",
+      "question": "52. Max with ENG torque at or below 30%",
+      "answer": "104.5 %",
+      "acceptedAnswers": [
+        "104.5",
+        "104.5 %",
+        "104,5"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 17,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-053",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "INTER TURBINE TEMPERATURE (ITT)",
+      "questionType": "fill-blank",
+      "question": "53. Twin Engine Operation (ITT)",
+      "answer": "Gauge P/N ...115: 300-810°C, 810°C, 925°C, 1090°C | Gauge P/N ...119: 300-810°C, 810°C, 940°C, 1090°C",
+      "acceptedAnswers": [
+        "300 to 810, 810, 925, 1090"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 18,
+      "points": 8,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a1",
+          "letter": "a.1",
+          "label": "Gauge P/N 212-075-067-115: Continuous operation",
+          "answer": "300 to 810 °C",
+          "acceptedAnswers": [
+            "300 to 810",
+            "300 - 810",
+            "300-810",
+            "300 sampai 810"
+          ],
+          "unit": "°C",
+          "placeholder": "Continuous..."
+        },
+        {
+          "id": "sub_a2",
+          "letter": "a.2",
+          "label": "Gauge P/N 212-075-067-115: Maximum continuous",
+          "answer": "810 °C",
+          "acceptedAnswers": [
+            "810",
+            "810 °C",
+            "810°C"
+          ],
+          "unit": "°C",
+          "placeholder": "Max continuous..."
+        },
+        {
+          "id": "sub_a3",
+          "letter": "a.3",
+          "label": "Gauge P/N 212-075-067-115: Maximum transient (5 sec max above 810°C)",
+          "answer": "925 °C",
+          "acceptedAnswers": [
+            "925",
+            "925 °C",
+            "925°C"
+          ],
+          "unit": "°C",
+          "placeholder": "Max transient..."
+        },
+        {
+          "id": "sub_a4",
+          "letter": "a.4",
+          "label": "Gauge P/N 212-075-067-115: Maximum for starting (2 sec max above 960°C)",
+          "answer": "1090 °C",
+          "acceptedAnswers": [
+            "1090",
+            "1090 °C",
+            "1090°C",
+            "1.090"
+          ],
+          "unit": "°C",
+          "placeholder": "Max starting..."
+        },
+        {
+          "id": "sub_b1",
+          "letter": "b.1",
+          "label": "Gauge P/N 212-075-067-119: Continuous operation",
+          "answer": "300 to 810 °C",
+          "acceptedAnswers": [
+            "300 to 810",
+            "300 - 810",
+            "300-810",
+            "300 sampai 810"
+          ],
+          "unit": "°C",
+          "placeholder": "Continuous..."
+        },
+        {
+          "id": "sub_b2",
+          "letter": "b.2",
+          "label": "Gauge P/N 212-075-067-119: Maximum continuous",
+          "answer": "810 °C",
+          "acceptedAnswers": [
+            "810",
+            "810 °C",
+            "810°C"
+          ],
+          "unit": "°C",
+          "placeholder": "Max continuous..."
+        },
+        {
+          "id": "sub_b3",
+          "letter": "b.3",
+          "label": "Gauge P/N 212-075-067-119: Maximum transient (5 sec max above 810°C)",
+          "answer": "940 °C",
+          "acceptedAnswers": [
+            "940",
+            "940 °C",
+            "940°C"
+          ],
+          "unit": "°C",
+          "placeholder": "Max transient..."
+        },
+        {
+          "id": "sub_b4",
+          "letter": "b.4",
+          "label": "Gauge P/N 212-075-067-119: Maximum for starting (2 sec max above 960°C)",
+          "answer": "1090 °C",
+          "acceptedAnswers": [
+            "1090",
+            "1090 °C",
+            "1090°C",
+            "1.090"
+          ],
+          "unit": "°C",
+          "placeholder": "Max starting..."
+        }
+      ]
+    },
+    {
+      "id": "B412-LIM-054",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "INTER TURBINE TEMPERATURE (ITT)",
+      "questionType": "fill-blank",
+      "question": "54. One Engine Inoperative (OEI) (ITT)",
+      "answer": "Gauge P/N ...115: 820°C, 820-925°C, 925°C | Gauge P/N ...119: 820°C, 820-940°C, 940°C",
+      "acceptedAnswers": [
+        "820, 820 to 925, 925"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 18,
+      "points": 6,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a1",
+          "letter": "a.1",
+          "label": "Gauge P/N 212-075-067-115: Maximum continuous OEI",
+          "answer": "820 °C",
+          "acceptedAnswers": [
+            "820",
+            "820 °C",
+            "820°C"
+          ],
+          "unit": "°C",
+          "placeholder": "Max continuous OEI..."
+        },
+        {
+          "id": "sub_a2",
+          "letter": "a.2",
+          "label": "Gauge P/N 212-075-067-115: 2 ½ Min OEI",
+          "answer": "820 to 925 °C",
+          "acceptedAnswers": [
+            "820 to 925",
+            "820 - 925",
+            "820-925",
+            "820 sampai 925"
+          ],
+          "unit": "°C",
+          "placeholder": "2.5 Min OEI..."
+        },
+        {
+          "id": "sub_a3",
+          "letter": "a.3",
+          "label": "Gauge P/N 212-075-067-115: Maximum OEI",
+          "answer": "925 °C",
+          "acceptedAnswers": [
+            "925",
+            "925 °C",
+            "925°C"
+          ],
+          "unit": "°C",
+          "placeholder": "Max OEI..."
+        },
+        {
+          "id": "sub_b1",
+          "letter": "b.1",
+          "label": "Gauge P/N 212-075-067-119: Maximum continuous OEI",
+          "answer": "820 °C",
+          "acceptedAnswers": [
+            "820",
+            "820 °C",
+            "820°C"
+          ],
+          "unit": "°C",
+          "placeholder": "Max continuous OEI..."
+        },
+        {
+          "id": "sub_b2",
+          "letter": "b.2",
+          "label": "Gauge P/N 212-075-067-119: 2 ½ Min OEI",
+          "answer": "820 to 940 °C",
+          "acceptedAnswers": [
+            "820 to 940",
+            "820 - 940",
+            "820-940",
+            "820 sampai 940"
+          ],
+          "unit": "°C",
+          "placeholder": "2.5 Min OEI..."
+        },
+        {
+          "id": "sub_b3",
+          "letter": "b.3",
+          "label": "Gauge P/N 212-075-067-119: Maximum OEI",
+          "answer": "940 °C",
+          "acceptedAnswers": [
+            "940",
+            "940 °C",
+            "940°C"
+          ],
+          "unit": "°C",
+          "placeholder": "Max OEI..."
+        }
+      ]
+    },
+    {
+      "id": "B412-LIM-055",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE TORQUE – OEI",
+      "questionType": "fill-blank",
+      "question": "55. Continuous OEI",
+      "answer": "5 to 73.2 %",
+      "acceptedAnswers": [
+        "5 to 73.2",
+        "5 - 73.2",
+        "5-73.2",
+        "5 sampai 73.2",
+        "5 to 73.2 %"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 18,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-056",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE TORQUE – OEI",
+      "questionType": "fill-blank",
+      "question": "56. Maximum continuous OEI",
+      "answer": "73.2 %",
+      "acceptedAnswers": [
+        "73.2",
+        "73.2 %",
+        "73,2"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 18,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-057",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE TORQUE – OEI",
+      "questionType": "fill-blank",
+      "question": "57. 2 ½ Min OEI",
+      "answer": "73.2 to 81 %",
+      "acceptedAnswers": [
+        "73.2 to 81",
+        "73.2 - 81",
+        "73.2-81",
+        "73.2 sampai 81",
+        "73.2 to 81 %"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 18,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-058",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE TORQUE – OEI",
+      "questionType": "fill-blank",
+      "question": "58. Maximum OEI",
+      "answer": "81 %",
+      "acceptedAnswers": [
+        "81",
+        "81 %",
+        "81%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 18,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-059",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "FUEL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "59. Minimum",
+      "answer": "4 PSI",
+      "acceptedAnswers": [
+        "4",
+        "4 PSI",
+        "4psi"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 18,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-060",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "FUEL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "60. Continuous operation",
+      "answer": "4 to 35 PSI",
+      "acceptedAnswers": [
+        "4 to 35",
+        "4 - 35",
+        "4-35",
+        "4 sampai 35",
+        "4 to 35 PSI"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 18,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-061",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "FUEL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "61. Maximum",
+      "answer": "35 PSI",
+      "acceptedAnswers": [
+        "35",
+        "35 PSI",
+        "35psi"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 18,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-062",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE OIL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "62. Gauge P/N 209-070-262-113",
+      "answer": "a. Minimum for flight idle 40 PSI | b. Operation below 79% N1 RPM 40 to 90 PSI | c. Continuous operation 90 to 115 PSI | d. Maximum 115 PSI",
+      "acceptedAnswers": [
+        "40, 40 to 90, 90 to 115, 115"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 18,
+      "points": 4,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "Minimum for flight idle",
+          "answer": "40 PSI",
+          "acceptedAnswers": [
+            "40",
+            "40 PSI",
+            "40psi"
+          ],
+          "unit": "PSI",
+          "placeholder": "Min idle..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "Operation below 79% N1 RPM",
+          "answer": "40 to 90 PSI",
+          "acceptedAnswers": [
+            "40 to 90",
+            "40 - 90",
+            "40-90",
+            "40 sampai 90"
+          ],
+          "unit": "PSI",
+          "placeholder": "Below 79% N1..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "Continuous operation",
+          "answer": "90 to 115 PSI",
+          "acceptedAnswers": [
+            "90 to 115",
+            "90 - 115",
+            "90-115",
+            "90 sampai 115"
+          ],
+          "unit": "PSI",
+          "placeholder": "Continuous..."
+        },
+        {
+          "id": "sub_d",
+          "letter": "d",
+          "label": "Maximum",
+          "answer": "115 PSI",
+          "acceptedAnswers": [
+            "115",
+            "115 PSI",
+            "115psi"
+          ],
+          "unit": "PSI",
+          "placeholder": "Maximum..."
+        }
+      ]
+    },
+    {
+      "id": "B412-LIM-063",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE OIL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "63. Gauge P/N 209-070-262-109",
+      "answer": "a. Minimum for flight idle 40 PSI | b. Operation below 79% N1 RPM 40 to 80 PSI | c. Continuous operation 80 to 115 PSI | d. Maximum 115 PSI",
+      "acceptedAnswers": [
+        "40, 40 to 80, 80 to 115, 115"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 18,
+      "points": 4,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "Minimum for flight idle",
+          "answer": "40 PSI",
+          "acceptedAnswers": [
+            "40",
+            "40 PSI",
+            "40psi"
+          ],
+          "unit": "PSI",
+          "placeholder": "Min idle..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "Operation below 79% N1 RPM",
+          "answer": "40 to 80 PSI",
+          "acceptedAnswers": [
+            "40 to 80",
+            "40 - 80",
+            "40-80",
+            "40 sampai 80"
+          ],
+          "unit": "PSI",
+          "placeholder": "Below 79% N1..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "Continuous operation",
+          "answer": "80 to 115 PSI",
+          "acceptedAnswers": [
+            "80 to 115",
+            "80 - 115",
+            "80-115",
+            "80 sampai 115"
+          ],
+          "unit": "PSI",
+          "placeholder": "Continuous..."
+        },
+        {
+          "id": "sub_d",
+          "letter": "d",
+          "label": "Maximum",
+          "answer": "115 PSI",
+          "acceptedAnswers": [
+            "115",
+            "115 PSI",
+            "115psi"
+          ],
+          "unit": "PSI",
+          "placeholder": "Maximum..."
+        }
+      ]
+    },
+    {
+      "id": "B412-LIM-064",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE OIL TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "64. Minimum",
+      "answer": "0 °C",
+      "acceptedAnswers": [
+        "0",
+        "0 °C",
+        "0°C",
+        "0 C"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-065",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE OIL TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "65. Continuous operation",
+      "answer": "0 to 115 °C",
+      "acceptedAnswers": [
+        "0 to 115",
+        "0 - 115",
+        "0-115",
+        "0 sampai 115",
+        "0 to 115 °C"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-066",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE OIL TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "66. Maximum for MIL-PRF-7808 oil",
+      "answer": "115 °C",
+      "acceptedAnswers": [
+        "115",
+        "115 °C",
+        "115°C",
+        "115 C"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-067",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ENGINE OIL TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "67. Maximum for MIL-PRF-23699 oil",
+      "answer": "120 °C",
+      "acceptedAnswers": [
+        "120",
+        "120 °C",
+        "120°C",
+        "120 C"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-068",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "C-BOX OIL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "68. Minimum for flight idle",
+      "answer": "40 PSI",
+      "acceptedAnswers": [
+        "40",
+        "40 PSI",
+        "40psi"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-069",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "C-BOX OIL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "69. Operation below 94% N2 RPM",
+      "answer": "40 to 60 PSI",
+      "acceptedAnswers": [
+        "40 to 60",
+        "40 - 60",
+        "40-60",
+        "40 sampai 60",
+        "40 to 60 PSI"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-070",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "C-BOX OIL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "70. Continuous operation",
+      "answer": "60 to 80 PSI",
+      "acceptedAnswers": [
+        "60 to 80",
+        "60 - 80",
+        "60-80",
+        "60 sampai 80",
+        "60 to 80 PSI"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-071",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "C-BOX OIL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "71. Maximum",
+      "answer": "80 PSI",
+      "acceptedAnswers": [
+        "80",
+        "80 PSI",
+        "80psi"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-072",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "C-BOX OIL TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "72. Minimum",
+      "answer": "0 °C",
+      "acceptedAnswers": [
+        "0",
+        "0 °C",
+        "0°C"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-073",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "C-BOX OIL TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "73. Continuous operation",
+      "answer": "0 to 115 °C",
+      "acceptedAnswers": [
+        "0 to 115",
+        "0 - 115",
+        "0-115",
+        "0 sampai 115",
+        "0 to 115 °C"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-074",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "C-BOX OIL TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "74. Maximum for MIL-PRF-7808 oil",
+      "answer": "115 °C",
+      "acceptedAnswers": [
+        "115",
+        "115 °C",
+        "115°C"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-075",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "C-BOX OIL TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "75. Maximum for MIL-PRF-23699 oil",
+      "answer": "120 °C",
+      "acceptedAnswers": [
+        "120",
+        "120 °C",
+        "120°C"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-076",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "XMSN OIL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "76. Minimum for flight idle",
+      "answer": "30 PSI",
+      "acceptedAnswers": [
+        "30",
+        "30 PSI",
+        "30psi"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-077",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "XMSN OIL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "77. Idle range",
+      "answer": "30 to 40 PSI",
+      "acceptedAnswers": [
+        "30 to 40",
+        "30 - 40",
+        "30-40",
+        "30 sampai 40",
+        "30 to 40 PSI"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-078",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "XMSN OIL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "78. Continuous operation",
+      "answer": "40 to 70 PSI",
+      "acceptedAnswers": [
+        "40 to 70",
+        "40 - 70",
+        "40-70",
+        "40 sampai 70",
+        "40 to 70 PSI"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-079",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "XMSN OIL PRESSURE",
+      "questionType": "fill-blank",
+      "question": "79. Maximum",
+      "answer": "70 PSI",
+      "acceptedAnswers": [
+        "70",
+        "70 PSI",
+        "70psi"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-080",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "XMSN OIL TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "80. Continuous operation",
+      "answer": "15 to 110 °C",
+      "acceptedAnswers": [
+        "15 to 110",
+        "15 - 110",
+        "15-110",
+        "15 sampai 110",
+        "15 to 110 °C"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-081",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "XMSN OIL TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "81. Maximum",
+      "answer": "110 °C",
+      "acceptedAnswers": [
+        "110",
+        "110 °C",
+        "110°C"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-082",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "MAST TORQUE",
+      "questionType": "fill-blank",
+      "question": "82. Maximum continuous",
+      "answer": "81 %",
+      "acceptedAnswers": [
+        "81",
+        "81 %",
+        "81%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-083",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "MAST TORQUE",
+      "questionType": "fill-blank",
+      "question": "83. Take off range (5 minutes max)",
+      "answer": "81 to 100 %",
+      "acceptedAnswers": [
+        "81 to 100",
+        "81 - 100",
+        "81-100",
+        "81 sampai 100",
+        "81 to 100 %"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-084",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "MAST TORQUE",
+      "questionType": "fill-blank",
+      "question": "84. Maximum",
+      "answer": "100 %",
+      "acceptedAnswers": [
+        "100",
+        "100 %",
+        "100%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-085",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – POWER ON",
+      "questionType": "fill-blank",
+      "question": "85. Minimum",
+      "answer": "97 %",
+      "acceptedAnswers": [
+        "97",
+        "97 %",
+        "97%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-086",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – POWER ON",
+      "questionType": "fill-blank",
+      "question": "86. Continuous operation at or below 6000 ft HD",
+      "answer": "97 to 100 %",
+      "acceptedAnswers": [
+        "97 to 100",
+        "97 - 100",
+        "97-100",
+        "97 sampai 100",
+        "97 to 100 %"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-087",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – POWER ON",
+      "questionType": "fill-blank",
+      "question": "87. Continuous operation above 6000 ft HD",
+      "answer": "100 %",
+      "acceptedAnswers": [
+        "100",
+        "100 %",
+        "100%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-088",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – POWER ON",
+      "questionType": "fill-blank",
+      "question": "88. Maximum continuous",
+      "answer": "100 %",
+      "acceptedAnswers": [
+        "100",
+        "100 %",
+        "100%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-089",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – POWER ON",
+      "questionType": "fill-blank",
+      "question": "89. Operation with ENG torque at or below 30%",
+      "answer": "100 to 104.5 %",
+      "acceptedAnswers": [
+        "100 to 104.5",
+        "100 - 104.5",
+        "100-104.5",
+        "100 sampai 104.5",
+        "100 to 104.5 %"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-090",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – POWER ON",
+      "questionType": "fill-blank",
+      "question": "90. Max with ENG torque at or below 30%",
+      "answer": "104.5 %",
+      "acceptedAnswers": [
+        "104.5",
+        "104.5 %",
+        "104,5"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-091",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – POWER OFF",
+      "questionType": "fill-blank",
+      "question": "91. Min for autorotation with gross weight below 8000 lbs (3629 kg)",
+      "answer": "80 %",
+      "acceptedAnswers": [
+        "80",
+        "80 %",
+        "80%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-092",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – POWER OFF",
+      "questionType": "fill-blank",
+      "question": "92. Power off operation with gross weight below 8000 lbs (3629 kg)",
+      "answer": "80 to 104.5 %",
+      "acceptedAnswers": [
+        "80 to 104.5",
+        "80 - 104.5",
+        "80-104.5",
+        "80 sampai 104.5",
+        "80 to 104.5 %"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-093",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – POWER OFF",
+      "questionType": "fill-blank",
+      "question": "93. Min for autorotation with gross weight at or above 8000 lbs (3629 kg)",
+      "answer": "91 %",
+      "acceptedAnswers": [
+        "91",
+        "91 %",
+        "91%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-094",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – POWER OFF",
+      "questionType": "fill-blank",
+      "question": "94. Maximum",
+      "answer": "104.5 %",
+      "acceptedAnswers": [
+        "104.5",
+        "104.5 %",
+        "104,5"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 19,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-095",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – GROUND OPERATION",
+      "questionType": "fill-blank",
+      "question": "95. Minimum",
+      "answer": "77 %",
+      "acceptedAnswers": [
+        "77",
+        "77 %",
+        "77%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-096",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – GROUND OPERATION",
+      "questionType": "fill-blank",
+      "question": "96. Minimum with stick centering ind system inoperative",
+      "answer": "97 %",
+      "acceptedAnswers": [
+        "97",
+        "97 %",
+        "97%"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-097",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "ROTOR RPM – GROUND OPERATION",
+      "questionType": "fill-blank",
+      "question": "97. Transient (avoid steady state autorotation)",
+      "answer": "26 to 77 %",
+      "acceptedAnswers": [
+        "26 to 77",
+        "26 - 77",
+        "26-77",
+        "26 sampai 77",
+        "26 to 77 %"
+      ],
+      "unit": "%",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-098",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "HYDRAULIC PRESSURE",
+      "questionType": "fill-blank",
+      "question": "98. Minimum",
+      "answer": "600 PSI",
+      "acceptedAnswers": [
+        "600",
+        "600 PSI",
+        "600psi"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-099",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "HYDRAULIC PRESSURE",
+      "questionType": "fill-blank",
+      "question": "99. Caution",
+      "answer": "600 to 900 PSI",
+      "acceptedAnswers": [
+        "600 to 900",
+        "600 - 900",
+        "600-900",
+        "600 sampai 900",
+        "600 to 900 PSI"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-100",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "HYDRAULIC PRESSURE",
+      "questionType": "fill-blank",
+      "question": "100. Continuous operation",
+      "answer": "900 to 1100 PSI",
+      "acceptedAnswers": [
+        "900 to 1100",
+        "900 - 1100",
+        "900-1100",
+        "900 sampai 1100",
+        "900 to 1100 PSI",
+        "900 to 1.100"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-101",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "HYDRAULIC PRESSURE",
+      "questionType": "fill-blank",
+      "question": "101. Maximum",
+      "answer": "1100 PSI",
+      "acceptedAnswers": [
+        "1100",
+        "1.100",
+        "1100 PSI",
+        "1100psi"
+      ],
+      "unit": "PSI",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-102",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "HYDRAULIC TEMPERATURE",
+      "questionType": "fill-blank",
+      "question": "102. Maximum",
+      "answer": "88 °C",
+      "acceptedAnswers": [
+        "88",
+        "88 °C",
+        "88°C",
+        "88 C"
+      ],
+      "unit": "°C",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-103",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AHRS ALIGNMENT",
+      "questionType": "fill-blank",
+      "question": "103. Pitch",
+      "answer": "less than ± 10°",
+      "acceptedAnswers": [
+        "less than ± 10°",
+        "less than +- 10",
+        "< 10",
+        "10",
+        "± 10°",
+        "+- 10°"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-104",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AHRS ALIGNMENT",
+      "questionType": "fill-blank",
+      "question": "104. Roll",
+      "answer": "less than ± 5°",
+      "acceptedAnswers": [
+        "less than ± 5°",
+        "less than +- 5",
+        "< 5",
+        "5",
+        "± 5°",
+        "+- 5°"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-105",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AHRS ALIGNMENT",
+      "questionType": "fill-blank",
+      "question": "105. Yaw",
+      "answer": "less than 1°/sec",
+      "acceptedAnswers": [
+        "less than 1°/sec",
+        "less than 1",
+        "< 1",
+        "1",
+        "1°/sec"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-LIM-106",
+      "aircraft": "BELL 412 EP",
+      "section": "LIMITATION",
+      "category": "AHRS ALIGNMENT",
+      "questionType": "fill-blank",
+      "question": "106. Lateral and longitudinal acceleration",
+      "answer": "less than 0.05g",
+      "acceptedAnswers": [
+        "less than 0.05g",
+        "0.05g",
+        "0.05",
+        "0,05g",
+        "0,05",
+        "< 0.05g"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 20,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-IND-001",
+      "aircraft": "BELL 412 EP",
+      "section": "INDICATOR LIMITATION",
+      "category": "Airspeed Dial Markings",
+      "questionType": "fill-blank",
+      "question": "1. Airspeed Indicator Markings",
+      "answer": "0-30: Unreliable | 30-140: Cont. Operation | 105: Max autorotation | 140: VNE",
+      "acceptedAnswers": [
+        "0-30: Unreliable | 30-140: Cont. Operation | 105: Max autorotation | 140: VNE"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 21,
+      "points": 4,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_1",
+          "letter": "a",
+          "label": "0 – 30 (Yellow)",
+          "answer": "Indicator Unreliable",
+          "acceptedAnswers": [
+            "Indicator Unreliable",
+            "Unreliable"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_2",
+          "letter": "b",
+          "label": "30 – 140 (Green)",
+          "answer": "Cont. Operation",
+          "acceptedAnswers": [
+            "Cont. Operation",
+            "Continuous Operation",
+            "Cont Operation"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_3",
+          "letter": "c",
+          "label": "105 (Blue/White)",
+          "answer": "Max for autorotation at or below 10.000 ft Hp",
+          "acceptedAnswers": [
+            "Max for autorotation at or below 10.000 ft Hp",
+            "Max for autorotation",
+            "Max autorotation"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_4",
+          "letter": "d",
+          "label": "140 (Red)",
+          "answer": "VNE",
+          "acceptedAnswers": [
+            "VNE",
+            "Vne"
+          ],
+          "placeholder": "Arti penunjukan..."
+        }
+      ]
+    },
+    {
+      "id": "B412-IND-002",
+      "aircraft": "BELL 412 EP",
+      "section": "INDICATOR LIMITATION",
+      "category": "Mast Torque Dial Markings",
+      "questionType": "fill-blank",
+      "question": "2. Mast Torque Indicator Markings",
+      "answer": "10-81: Cont. Operation | 81-100: 5 Min Take Off Range | 100: Maximum",
+      "acceptedAnswers": [
+        "10-81: Cont. Operation | 81-100: 5 Min Take Off Range | 100: Maximum"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 22,
+      "points": 3,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_1",
+          "letter": "a",
+          "label": "10 – 81 (Green)",
+          "answer": "Cont. Operation",
+          "acceptedAnswers": [
+            "Cont. Operation",
+            "Continuous Operation"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_2",
+          "letter": "b",
+          "label": "81 – 100 (Yellow)",
+          "answer": "5 Min Take Off Range",
+          "acceptedAnswers": [
+            "5 Min Take Off Range",
+            "5 Min Take Off",
+            "Take off range"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_3",
+          "letter": "c",
+          "label": "100 (Red)",
+          "answer": "Maximum",
+          "acceptedAnswers": [
+            "Maximum",
+            "Max"
+          ],
+          "placeholder": "Arti penunjukan..."
+        }
+      ]
+    },
+    {
+      "id": "B412-IND-003",
+      "aircraft": "BELL 412 EP",
+      "section": "INDICATOR LIMITATION",
+      "category": "Engine Torque Dial Markings",
+      "questionType": "fill-blank",
+      "question": "3. Engine Torque Indicator Markings",
+      "answer": "5-73.2: Cont. OEI Operation | 73.2-81: 2 ½ OEI | 81: Maximum OEI",
+      "acceptedAnswers": [
+        "5-73.2: Cont. OEI Operation | 73.2-81: 2 ½ OEI | 81: Maximum OEI"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 23,
+      "points": 3,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_1",
+          "letter": "a",
+          "label": "5 – 73.2 (Green)",
+          "answer": "Cont. OEI Operation",
+          "acceptedAnswers": [
+            "Cont. OEI Operation",
+            "Continuous OEI Operation",
+            "Cont. OEI"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_2",
+          "letter": "b",
+          "label": "73.2 – 81 (Yellow)",
+          "answer": "2 ½ OEI",
+          "acceptedAnswers": [
+            "2 ½ OEI",
+            "2.5 OEI",
+            "2 1/2 OEI"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_3",
+          "letter": "c",
+          "label": "81 (Red)",
+          "answer": "Maximum OEI",
+          "acceptedAnswers": [
+            "Maximum OEI",
+            "Max OEI"
+          ],
+          "placeholder": "Arti penunjukan..."
+        }
+      ]
+    },
+    {
+      "id": "B412-IND-004",
+      "aircraft": "BELL 412 EP",
+      "section": "INDICATOR LIMITATION",
+      "category": "Rotor RPM (Nr) Dial Markings",
+      "questionType": "fill-blank",
+      "question": "4. Rotor RPM (Nr) Indicator Markings",
+      "answer": "26-77: Transient Ground | 80: Min autorotation | 80-91: Power off | 91-104.5: Cont. Power off | 104.5: Maximum",
+      "acceptedAnswers": [
+        "26-77: Transient Ground | 80: Min autorotation | 80-91: Power off | 91-104.5: Cont. Power off | 104.5: Maximum"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 24,
+      "points": 5,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_1",
+          "letter": "a",
+          "label": "26 – 77 (Yellow)",
+          "answer": "Transient Ground Operation",
+          "acceptedAnswers": [
+            "Transient Ground Operation",
+            "Transient Ground"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_2",
+          "letter": "b",
+          "label": "80 (Red)",
+          "answer": "Min for Autorotation below 8000 lbs gross weight",
+          "acceptedAnswers": [
+            "Min for Autorotation below 8000 lbs",
+            "Min for autorotation"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_3",
+          "letter": "c",
+          "label": "80 – 91 (Yellow)",
+          "answer": "Power Off Operation below 8000 lbs gross weight",
+          "acceptedAnswers": [
+            "Power Off Operation below 8000 lbs",
+            "Power off below 8000 lbs"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_4",
+          "letter": "d",
+          "label": "91 – 104.5 (Green)",
+          "answer": "Cont. Power Off Operation (Min 91%)",
+          "acceptedAnswers": [
+            "Cont. Power Off Operation",
+            "Cont Power Off"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_5",
+          "letter": "e",
+          "label": "104.5 (Red)",
+          "answer": "Maximum",
+          "acceptedAnswers": [
+            "Maximum",
+            "Max"
+          ],
+          "placeholder": "Arti penunjukan..."
+        }
+      ]
+    },
+    {
+      "id": "B412-IND-005",
+      "aircraft": "BELL 412 EP",
+      "section": "INDICATOR LIMITATION",
+      "category": "Gas Producer RPM (Ni)",
+      "questionType": "fill-blank",
+      "question": "5. Gas Producer RPM (Ni) Dial Markings",
+      "answer": "12: Min start | 61: Idle | 61-103.1: Continuous | 103.1: Max Cont | 103.1-103.7: Cont OEI | 103.7-109.2: 2.5 Min OEI",
+      "acceptedAnswers": [
+        "12: Min start | 61: Idle | 61-103.1: Continuous | 103.1: Max Cont | 103.1-103.7: Cont OEI | 103.7-109.2: 2.5 Min OEI"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 25,
+      "points": 4,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_1",
+          "letter": "a",
+          "label": "12",
+          "answer": "Minimum for opening throttle during start",
+          "acceptedAnswers": [
+            "Minimum for opening throttle during start",
+            "Min for opening throttle"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_2",
+          "letter": "b",
+          "label": "61",
+          "answer": "Idle RPM",
+          "acceptedAnswers": [
+            "Idle RPM",
+            "Idle"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_3",
+          "letter": "c",
+          "label": "61 - 103.1",
+          "answer": "Continuous Operation",
+          "acceptedAnswers": [
+            "Continuous Operation",
+            "Cont Operation"
+          ],
+          "placeholder": "Arti penunjukan..."
+        },
+        {
+          "id": "sub_4",
+          "letter": "d",
+          "label": "103.1",
+          "answer": "Maximum Continuous",
+          "acceptedAnswers": [
+            "Maximum Continuous",
+            "Max Continuous"
+          ],
+          "placeholder": "Arti penunjukan..."
+        }
+      ]
+    },
+    {
+      "id": "B412-EMER-001",
+      "aircraft": "BELL 412 EP",
+      "section": "EMERGENCY PROCEDURES",
+      "category": "Terminology",
+      "questionType": "fill-blank",
+      "question": "1. TERMINOLOGY",
+      "answer": "a. LAND AS SOON AS POSSIBLE Land without delay at nearest suitable area | b. LAND AS SOON AS PRACTICAL Discretion of pilot",
+      "acceptedAnswers": [
+        "a. LAND AS SOON AS POSSIBLE Land without delay at nearest suitable area | b. LAND AS SOON AS PRACTICAL Discretion of pilot"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 10,
+      "points": 2,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "LAND AS SOON AS POSSIBLE",
+          "answer": "Land without delay at the nearest suitable area (i.e. open field) at which safe approach and landing is reasonably assured",
+          "acceptedAnswers": [
+            "Land without delay at the nearest suitable area",
+            "Land without delay at the nearest suitable area (i.e. open field) at which safe approach and landing is reasonably assured",
+            "Land without delay",
+            "Land without delay at nearest suitable area"
+          ],
+          "placeholder": "Definisi..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "LAND AS SOON AS PRACTICAL",
+          "answer": "The duration of the flight and landing site are at the discretion of the pilot. Extended flight beyond the nearest approved landing area is not recommended",
+          "acceptedAnswers": [
+            "The duration of the flight and landing site are at the discretion of the pilot",
+            "The duration of the flight and landing site are at the discretion of the pilot. Extended flight beyond the nearest approved landing area is not recommended",
+            "At the discretion of the pilot"
+          ],
+          "placeholder": "Definisi..."
+        }
+      ]
+    },
+    {
+      "id": "B412-EMER-002",
+      "aircraft": "BELL 412 EP",
+      "section": "EMERGENCY PROCEDURES",
+      "category": "Single Engine Failure",
+      "questionType": "fill-blank",
+      "question": "2. SINGLE ENGINE FAILURE (INDICATION)",
+      "answer": "a. ENG 1 OUT or ENG 2 OUT W/L – ILLUMINATE | b. NI drop below 53% and decreasing | c. NII drop below 85% and decreasing | d. ITT drop below 400°C and decreasing | e. No 1 or 2 OIL PRESS C/L – ILLUMINATE | f. DC GEN C/L (affected Eng) – ILLUMINATE | g. PART SEP (affected Eng) – ILLUMINATE | h. NII NORMAL ENG drop to 97%",
+      "acceptedAnswers": [
+        "a. ENG 1 OUT or ENG 2 OUT W/L – ILLUMINATE | b. NI drop below 53% and decreasing | c. NII drop below 85% and decreasing | d. ITT drop below 400°C and decreasing | e. No 1 or 2 OIL PRESS C/L – ILLUMINATE | f. DC GEN C/L (affected Eng) – ILLUMINATE | g. PART SEP (affected Eng) – ILLUMINATE | h. NII NORMAL ENG drop to 97%"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 11,
+      "points": 8,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "ENG 1 OUT or ENG 2 OUT W/L",
+          "answer": "ENG 1 OUT or ENG 2 OUT W/L – ILLUMINATE",
+          "acceptedAnswers": [
+            "ENG 1 OUT or ENG 2 OUT W/L – ILLUMINATE",
+            "ENG 1 OUT or ENG 2 OUT W/L ILLUMINATE",
+            "ENG 1 OUT or ENG 2 OUT ILLUMINATE",
+            "ENG OUT W/L ILLUMINATE",
+            "ILLUMINATE"
+          ],
+          "placeholder": "Indikasi a..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "NI",
+          "answer": "NI drop below 53% and decreasing",
+          "acceptedAnswers": [
+            "NI drop below 53% and decreasing",
+            "N1 drop below 53% and decreasing",
+            "NI drop below 53%",
+            "N1 drop below 53%"
+          ],
+          "placeholder": "Indikasi b..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "NII",
+          "answer": "NII drop below 85% and decreasing",
+          "acceptedAnswers": [
+            "NII drop below 85% and decreasing",
+            "N2 drop below 85% and decreasing",
+            "NII drop below 85%",
+            "N2 drop below 85%"
+          ],
+          "placeholder": "Indikasi c..."
+        },
+        {
+          "id": "sub_d",
+          "letter": "d",
+          "label": "ITT",
+          "answer": "ITT drop below 400°C and decreasing",
+          "acceptedAnswers": [
+            "ITT drop below 400°C and decreasing",
+            "ITT drop below 400°C",
+            "ITT below 400C"
+          ],
+          "placeholder": "Indikasi d..."
+        },
+        {
+          "id": "sub_e",
+          "letter": "e",
+          "label": "No 1 or 2 OIL PRESS C/L",
+          "answer": "No 1 or 2 OIL PRESS C/L – ILLUMINATE",
+          "acceptedAnswers": [
+            "No 1 or 2 OIL PRESS C/L – ILLUMINATE",
+            "OIL PRESS C/L – ILLUMINATE",
+            "ILLUMINATE"
+          ],
+          "placeholder": "Indikasi e..."
+        },
+        {
+          "id": "sub_f",
+          "letter": "f",
+          "label": "DC GEN C/L (affected Eng)",
+          "answer": "DC GEN C/L (affected Eng) – ILLUMINATE",
+          "acceptedAnswers": [
+            "DC GEN C/L (affected Eng) – ILLUMINATE",
+            "DC GEN C/L – ILLUMINATE",
+            "ILLUMINATE"
+          ],
+          "placeholder": "Indikasi f..."
+        },
+        {
+          "id": "sub_g",
+          "letter": "g",
+          "label": "PART SEP (affected Eng)",
+          "answer": "PART SEP (affected Eng) – ILLUMINATE",
+          "acceptedAnswers": [
+            "PART SEP (affected Eng) – ILLUMINATE",
+            "PART SEP – ILLUMINATE",
+            "ILLUMINATE"
+          ],
+          "placeholder": "Indikasi g..."
+        },
+        {
+          "id": "sub_h",
+          "letter": "h",
+          "label": "NII NORMAL ENG",
+          "answer": "NII NORMAL ENG drop to 97%",
+          "acceptedAnswers": [
+            "NII NORMAL ENG drop to 97%",
+            "drop to 97%",
+            "97%"
+          ],
+          "placeholder": "Indikasi h..."
+        }
+      ]
+    },
+    {
+      "id": "B412-EMER-003",
+      "aircraft": "BELL 412 EP",
+      "section": "EMERGENCY PROCEDURES",
+      "category": "Single Engine Failure",
+      "questionType": "fill-blank",
+      "question": "2. SINGLE ENGINE FAILURE (PROCEDURE)",
+      "answer": "a. Reduce power | b. Set airspeed 70 kts | c. Set NII 100% if possible | d. IDLE STOP RELEASE to affected Eng | e. THROTTLE – CLOSED | f. BOOST PUMP – OFF | g. FUEL SWITCH – OFF | h. FUEL XFEED – OVRD CLOSE | i. FUEL INTCON – OPEN | j. GEN (affected Eng) – OFF | k. NON-ESNTL BUS – AS DESIRED | l. BATT BUS 1 & 2 – ON | m. MASTER CAUTION LT - RESET | n. SHALLOW APP – RUN ON LANDING",
+      "acceptedAnswers": [
+        "a. Reduce power | b. Set airspeed 70 kts | c. Set NII 100% if possible | d. IDLE STOP RELEASE to affected Eng | e. THROTTLE – CLOSED | f. BOOST PUMP – OFF | g. FUEL SWITCH – OFF | h. FUEL XFEED – OVRD CLOSE | i. FUEL INTCON – OPEN | j. GEN (affected Eng) – OFF | k. NON-ESNTL BUS – AS DESIRED | l. BATT BUS 1 & 2 – ON | m. MASTER CAUTION LT - RESET | n. SHALLOW APP – RUN ON LANDING"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 11,
+      "points": 14,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "Power (FLY THE A/C)",
+          "answer": "Reduce power",
+          "acceptedAnswers": [
+            "Reduce power"
+          ],
+          "placeholder": "Tindakan a..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "Airspeed",
+          "answer": "Set airspeed 70 kts",
+          "acceptedAnswers": [
+            "Set airspeed 70 kts",
+            "70 kts",
+            "Airspeed 70 kts"
+          ],
+          "placeholder": "Tindakan b..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "NII",
+          "answer": "Set NII 100% if possible",
+          "acceptedAnswers": [
+            "Set NII 100% if possible",
+            "Set N2 100% if possible",
+            "Set N2 100%",
+            "Set NII 100%"
+          ],
+          "placeholder": "Tindakan c..."
+        },
+        {
+          "id": "sub_d",
+          "letter": "d",
+          "label": "IDLE STOP (IDENTIFY)",
+          "answer": "IDLE STOP RELEASE to affected Eng",
+          "acceptedAnswers": [
+            "IDLE STOP RELEASE to affected Eng",
+            "IDLE STOP RELEASE"
+          ],
+          "placeholder": "Tindakan d..."
+        },
+        {
+          "id": "sub_e",
+          "letter": "e",
+          "label": "THROTTLE",
+          "answer": "THROTTLE – CLOSED",
+          "acceptedAnswers": [
+            "THROTTLE – CLOSED",
+            "THROTTLE - CLOSED",
+            "THROTTLE CLOSED",
+            "CLOSED"
+          ],
+          "placeholder": "Tindakan e..."
+        },
+        {
+          "id": "sub_f",
+          "letter": "f",
+          "label": "BOOST PUMP",
+          "answer": "BOOST PUMP – OFF",
+          "acceptedAnswers": [
+            "BOOST PUMP – OFF",
+            "BOOST PUMP - OFF",
+            "BOOST PUMP OFF",
+            "OFF"
+          ],
+          "placeholder": "Tindakan f..."
+        },
+        {
+          "id": "sub_g",
+          "letter": "g",
+          "label": "FUEL SWITCH",
+          "answer": "FUEL SWITCH – OFF",
+          "acceptedAnswers": [
+            "FUEL SWITCH – OFF",
+            "FUEL SWITCH - OFF",
+            "FUEL SWITCH OFF",
+            "OFF"
+          ],
+          "placeholder": "Tindakan g..."
+        },
+        {
+          "id": "sub_h",
+          "letter": "h",
+          "label": "FUEL XFEED",
+          "answer": "FUEL XFEED – OVRD CLOSE",
+          "acceptedAnswers": [
+            "FUEL XFEED – OVRD CLOSE",
+            "FUEL XFEED - OVRD CLOSE",
+            "OVRD CLOSE",
+            "CLOSE"
+          ],
+          "placeholder": "Tindakan h..."
+        },
+        {
+          "id": "sub_i",
+          "letter": "i",
+          "label": "FUEL INTCON",
+          "answer": "FUEL INTCON – OPEN",
+          "acceptedAnswers": [
+            "FUEL INTCON – OPEN",
+            "FUEL INTCON - OPEN",
+            "OPEN"
+          ],
+          "placeholder": "Tindakan i..."
+        },
+        {
+          "id": "sub_j",
+          "letter": "j",
+          "label": "GEN (affected Eng)",
+          "answer": "GEN (affected Eng) – OFF",
+          "acceptedAnswers": [
+            "GEN (affected Eng) – OFF",
+            "GEN - OFF",
+            "OFF"
+          ],
+          "placeholder": "Tindakan j..."
+        },
+        {
+          "id": "sub_k",
+          "letter": "k",
+          "label": "NON-ESNTL BUS",
+          "answer": "NON-ESNTL BUS – AS DESIRED",
+          "acceptedAnswers": [
+            "NON-ESNTL BUS – AS DESIRED",
+            "AS DESIRED"
+          ],
+          "placeholder": "Tindakan k..."
+        },
+        {
+          "id": "sub_l",
+          "letter": "l",
+          "label": "BATT BUS 1 & 2",
+          "answer": "BATT BUS 1 & 2 – ON",
+          "acceptedAnswers": [
+            "BATT BUS 1 & 2 – ON",
+            "ON"
+          ],
+          "placeholder": "Tindakan l..."
+        },
+        {
+          "id": "sub_m",
+          "letter": "m",
+          "label": "MASTER CAUTION LT",
+          "answer": "MASTER CAUTION LT - RESET",
+          "acceptedAnswers": [
+            "MASTER CAUTION LT - RESET",
+            "RESET"
+          ],
+          "placeholder": "Tindakan m..."
+        },
+        {
+          "id": "sub_n",
+          "letter": "n",
+          "label": "LAND AS SOON AS PRACTICAL",
+          "answer": "SHALLOW APP – RUN ON LANDING",
+          "acceptedAnswers": [
+            "SHALLOW APP – RUN ON LANDING",
+            "SHALLOW APP - RUN ON LANDING",
+            "RUN ON LANDING"
+          ],
+          "placeholder": "Tindakan n..."
+        }
+      ]
+    },
+    {
+      "id": "B412-EMER-004",
+      "aircraft": "BELL 412 EP",
+      "section": "EMERGENCY PROCEDURES",
+      "category": "Dual Engine Failure",
+      "questionType": "fill-blank",
+      "question": "3. DUAL ENGINE FAILURE (INDICATION)",
+      "answer": "a. ENG 1 OUT & ENG 2 OUT W/L ILLUMINATE | b. NI drop below 53% and decreasing (both) | c. NII drop below 85% and decreasing (both) | d. ITT drop below 400°C and decreasing (both) | e. No 1 & 2 OIL PRESS C/L – ILLUMINATE | f. DC GEN C/L (both Eng) – ILLUMINATE | g. PART SEP (both Eng) – ILLUMINATE",
+      "acceptedAnswers": [
+        "a. ENG 1 OUT & ENG 2 OUT W/L ILLUMINATE | b. NI drop below 53% and decreasing (both) | c. NII drop below 85% and decreasing (both) | d. ITT drop below 400°C and decreasing (both) | e. No 1 & 2 OIL PRESS C/L – ILLUMINATE | f. DC GEN C/L (both Eng) – ILLUMINATE | g. PART SEP (both Eng) – ILLUMINATE"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 12,
+      "points": 7,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "ENG 1 OUT & ENG 2 OUT W/L",
+          "answer": "ENG 1 OUT & ENG 2 OUT W/L ILLUMINATE",
+          "acceptedAnswers": [
+            "ENG 1 OUT & ENG 2 OUT W/L ILLUMINATE",
+            "ILLUMINATE"
+          ],
+          "placeholder": "Indikasi a..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "NI",
+          "answer": "NI drop below 53% and decreasing (both)",
+          "acceptedAnswers": [
+            "NI drop below 53% and decreasing (both)",
+            "NI drop below 53%",
+            "N1 drop below 53%"
+          ],
+          "placeholder": "Indikasi b..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "NII",
+          "answer": "NII drop below 85% and decreasing (both)",
+          "acceptedAnswers": [
+            "NII drop below 85% and decreasing (both)",
+            "NII drop below 85%",
+            "N2 drop below 85%"
+          ],
+          "placeholder": "Indikasi c..."
+        },
+        {
+          "id": "sub_d",
+          "letter": "d",
+          "label": "ITT",
+          "answer": "ITT drop below 400°C and decreasing (both)",
+          "acceptedAnswers": [
+            "ITT drop below 400°C and decreasing (both)",
+            "ITT drop below 400°C",
+            "below 400C"
+          ],
+          "placeholder": "Indikasi d..."
+        },
+        {
+          "id": "sub_e",
+          "letter": "e",
+          "label": "No 1 & 2 OIL PRESS C/L",
+          "answer": "No 1 & 2 OIL PRESS C/L – ILLUMINATE",
+          "acceptedAnswers": [
+            "No 1 & 2 OIL PRESS C/L – ILLUMINATE",
+            "ILLUMINATE"
+          ],
+          "placeholder": "Indikasi e..."
+        },
+        {
+          "id": "sub_f",
+          "letter": "f",
+          "label": "DC GEN C/L (both Eng)",
+          "answer": "DC GEN C/L (both Eng) – ILLUMINATE",
+          "acceptedAnswers": [
+            "DC GEN C/L (both Eng) – ILLUMINATE",
+            "ILLUMINATE"
+          ],
+          "placeholder": "Indikasi f..."
+        },
+        {
+          "id": "sub_g",
+          "letter": "g",
+          "label": "PART SEP (both Eng)",
+          "answer": "PART SEP (both Eng) – ILLUMINATE",
+          "acceptedAnswers": [
+            "PART SEP (both Eng) – ILLUMINATE",
+            "ILLUMINATE"
+          ],
+          "placeholder": "Indikasi g..."
+        }
+      ]
+    },
+    {
+      "id": "B412-EMER-005",
+      "aircraft": "BELL 412 EP",
+      "section": "EMERGENCY PROCEDURES",
+      "category": "Dual Engine Failure",
+      "questionType": "fill-blank",
+      "question": "3. DUAL ENGINE FAILURE (PROCEDURE - Perform AUTOROTATION)",
+      "answer": "a. Collective FULL DOWN | b. THROTTLE - CLOSE | c. Set airspeed 65 - 90 kts | d. ROTOR RPM – ON THE GREEN | e. 300 FT AGL – OPEN THROTTLE | f. 100 FT AGL – FLARE | g. FIRST APPLICATION",
+      "acceptedAnswers": [
+        "a. Collective FULL DOWN | b. THROTTLE - CLOSE | c. Set airspeed 65 - 90 kts | d. ROTOR RPM – ON THE GREEN | e. 300 FT AGL – OPEN THROTTLE | f. 100 FT AGL – FLARE | g. FIRST APPLICATION"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 12,
+      "points": 7,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "Collective",
+          "answer": "Collective FULL DOWN",
+          "acceptedAnswers": [
+            "Collective FULL DOWN",
+            "FULL DOWN",
+            "Full down"
+          ],
+          "placeholder": "Tindakan a..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "THROTTLE",
+          "answer": "THROTTLE - CLOSE",
+          "acceptedAnswers": [
+            "THROTTLE - CLOSE",
+            "THROTTLE – CLOSE",
+            "THROTTLE CLOSE",
+            "CLOSE"
+          ],
+          "placeholder": "Tindakan b..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "Airspeed",
+          "answer": "Set airspeed 65 - 90 kts",
+          "acceptedAnswers": [
+            "Set airspeed 65 - 90 kts",
+            "65 - 90 kts",
+            "65-90 kts",
+            "Airspeed 65-90 kts"
+          ],
+          "placeholder": "Tindakan c..."
+        },
+        {
+          "id": "sub_d",
+          "letter": "d",
+          "label": "ROTOR RPM",
+          "answer": "ROTOR RPM – ON THE GREEN",
+          "acceptedAnswers": [
+            "ROTOR RPM – ON THE GREEN",
+            "ROTOR RPM - ON THE GREEN",
+            "ROTOR RPM ON THE GREEN",
+            "ON THE GREEN"
+          ],
+          "placeholder": "Tindakan d..."
+        },
+        {
+          "id": "sub_e",
+          "letter": "e",
+          "label": "300 FT AGL (ALTIMETER – CX READING)",
+          "answer": "300 FT AGL – OPEN THROTTLE",
+          "acceptedAnswers": [
+            "300 FT AGL – OPEN THROTTLE",
+            "OPEN THROTTLE",
+            "Open throttle"
+          ],
+          "placeholder": "Tindakan e..."
+        },
+        {
+          "id": "sub_f",
+          "letter": "f",
+          "label": "100 FT AGL",
+          "answer": "100 FT AGL – FLARE",
+          "acceptedAnswers": [
+            "100 FT AGL – FLARE",
+            "FLARE",
+            "Flare"
+          ],
+          "placeholder": "Tindakan f..."
+        },
+        {
+          "id": "sub_g",
+          "letter": "g",
+          "label": "Touchdown",
+          "answer": "FIRST APPLICATION",
+          "acceptedAnswers": [
+            "FIRST APPLICATION",
+            "First application"
+          ],
+          "placeholder": "Tindakan g..."
+        }
+      ]
+    },
+    {
+      "id": "B412-EMER-006",
+      "aircraft": "BELL 412 EP",
+      "section": "EMERGENCY PROCEDURES",
+      "category": "Engine Fire In Flight",
+      "questionType": "fill-blank",
+      "question": "4. ENGINE FIRE – in flight (INDICATION)",
+      "answer": "FIRE 1 PULL or FIRE 2 PULL handle – ILLUMINATE",
+      "acceptedAnswers": [
+        "FIRE 1 PULL or FIRE 2 PULL handle – ILLUMINATE"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 13,
+      "points": 1,
+      "verified": true
+    },
+    {
+      "id": "B412-EMER-007",
+      "aircraft": "BELL 412 EP",
+      "section": "EMERGENCY PROCEDURES",
+      "category": "Engine Fire In Flight",
+      "questionType": "fill-blank",
+      "question": "4. ENGINE FIRE – in flight (PROCEDURE)",
+      "answer": "a. FIRE PULL handle (affected Eng) – PULL | b. FIRE EXT – MAIN | c. Reduce power | d. Set airspeed 70 kts | e. Set NII 100% if possible | f. IDLE STOP RELEASE | g. THROTTLE – CLOSED | h. BOOST PUMP – OFF | i. FUEL SWITCH – OFF | j. FUEL XFEED – OVRD CLOSE | k. FUEL INTCON – OPEN | l. GEN (affected Eng) – OFF | m. NON-ESNTL BUS – AS DESIRED | n. BATT BUS 1 & 2 – ON | o. MASTER CAUTION LT - RESET | p. FIRE EXT – RESERVE (if 10s light ON) | q. SHALLOW APP – RUN ON LANDING | r. Complete Eng Shutdown | s. Exit Helicopter",
+      "acceptedAnswers": [
+        "a. FIRE PULL handle (affected Eng) – PULL | b. FIRE EXT – MAIN | c. Reduce power | d. Set airspeed 70 kts | e. Set NII 100% if possible | f. IDLE STOP RELEASE | g. THROTTLE – CLOSED | h. BOOST PUMP – OFF | i. FUEL SWITCH – OFF | j. FUEL XFEED – OVRD CLOSE | k. FUEL INTCON – OPEN | l. GEN (affected Eng) – OFF | m. NON-ESNTL BUS – AS DESIRED | n. BATT BUS 1 & 2 – ON | o. MASTER CAUTION LT - RESET | p. FIRE EXT – RESERVE (if 10s light ON) | q. SHALLOW APP – RUN ON LANDING | r. Complete Eng Shutdown | s. Exit Helicopter"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 13,
+      "points": 19,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "FIRE PULL handle (affected Eng)",
+          "answer": "FIRE PULL handle (affected Eng) – PULL",
+          "acceptedAnswers": [
+            "FIRE PULL handle (affected Eng) – PULL",
+            "PULL"
+          ],
+          "placeholder": "Tindakan a..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "FIRE EXT",
+          "answer": "FIRE EXT – MAIN",
+          "acceptedAnswers": [
+            "FIRE EXT – MAIN",
+            "MAIN"
+          ],
+          "placeholder": "Tindakan b..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "Power (FLY THE A/C)",
+          "answer": "Reduce power",
+          "acceptedAnswers": [
+            "Reduce power"
+          ],
+          "placeholder": "Tindakan c..."
+        },
+        {
+          "id": "sub_d",
+          "letter": "d",
+          "label": "Airspeed",
+          "answer": "Set airspeed 70 kts",
+          "acceptedAnswers": [
+            "Set airspeed 70 kts",
+            "70 kts"
+          ],
+          "placeholder": "Tindakan d..."
+        },
+        {
+          "id": "sub_e",
+          "letter": "e",
+          "label": "NII",
+          "answer": "Set NII 100% if possible",
+          "acceptedAnswers": [
+            "Set NII 100% if possible",
+            "100%"
+          ],
+          "placeholder": "Tindakan e..."
+        },
+        {
+          "id": "sub_f",
+          "letter": "f",
+          "label": "IDLE STOP RELEASE",
+          "answer": "IDLE STOP RELEASE to affected Eng",
+          "acceptedAnswers": [
+            "IDLE STOP RELEASE to affected Eng",
+            "IDLE STOP RELEASE"
+          ],
+          "placeholder": "Tindakan f..."
+        },
+        {
+          "id": "sub_g",
+          "letter": "g",
+          "label": "THROTTLE",
+          "answer": "THROTTLE – CLOSED",
+          "acceptedAnswers": [
+            "THROTTLE – CLOSED",
+            "CLOSED"
+          ],
+          "placeholder": "Tindakan g..."
+        },
+        {
+          "id": "sub_h",
+          "letter": "h",
+          "label": "BOOST PUMP",
+          "answer": "BOOST PUMP – OFF",
+          "acceptedAnswers": [
+            "BOOST PUMP – OFF",
+            "OFF"
+          ],
+          "placeholder": "Tindakan h..."
+        },
+        {
+          "id": "sub_i",
+          "letter": "i",
+          "label": "FUEL SWITCH",
+          "answer": "FUEL SWITCH – OFF",
+          "acceptedAnswers": [
+            "FUEL SWITCH – OFF",
+            "OFF"
+          ],
+          "placeholder": "Tindakan i..."
+        },
+        {
+          "id": "sub_j",
+          "letter": "j",
+          "label": "FUEL XFEED",
+          "answer": "FUEL XFEED – OVRD CLOSE",
+          "acceptedAnswers": [
+            "FUEL XFEED – OVRD CLOSE",
+            "OVRD CLOSE"
+          ],
+          "placeholder": "Tindakan j..."
+        },
+        {
+          "id": "sub_k",
+          "letter": "k",
+          "label": "FUEL INTCON",
+          "answer": "FUEL INTCON – OPEN",
+          "acceptedAnswers": [
+            "FUEL INTCON – OPEN",
+            "OPEN"
+          ],
+          "placeholder": "Tindakan k..."
+        },
+        {
+          "id": "sub_l",
+          "letter": "l",
+          "label": "GEN (affected Eng)",
+          "answer": "GEN (affected Eng) – OFF",
+          "acceptedAnswers": [
+            "GEN (affected Eng) – OFF",
+            "OFF"
+          ],
+          "placeholder": "Tindakan l..."
+        },
+        {
+          "id": "sub_m",
+          "letter": "m",
+          "label": "NON-ESNTL BUS",
+          "answer": "NON-ESNTL BUS – AS DESIRED",
+          "acceptedAnswers": [
+            "NON-ESNTL BUS – AS DESIRED",
+            "AS DESIRED"
+          ],
+          "placeholder": "Tindakan m..."
+        },
+        {
+          "id": "sub_n",
+          "letter": "n",
+          "label": "BATT BUS 1 & 2",
+          "answer": "BATT BUS 1 & 2 – ON",
+          "acceptedAnswers": [
+            "BATT BUS 1 & 2 – ON",
+            "ON"
+          ],
+          "placeholder": "Tindakan n..."
+        },
+        {
+          "id": "sub_o",
+          "letter": "o",
+          "label": "MASTER CAUTION LT",
+          "answer": "MASTER CAUTION LT - RESET",
+          "acceptedAnswers": [
+            "MASTER CAUTION LT - RESET",
+            "RESET"
+          ],
+          "placeholder": "Tindakan o..."
+        },
+        {
+          "id": "sub_p",
+          "letter": "p",
+          "label": "If 10 second FIRE PULL W/L remains ON",
+          "answer": "FIRE EXT – RESERVE",
+          "acceptedAnswers": [
+            "FIRE EXT – RESERVE",
+            "RESERVE"
+          ],
+          "placeholder": "Tindakan p..."
+        },
+        {
+          "id": "sub_q",
+          "letter": "q",
+          "label": "LAND AS SOON AS POSSIBLE",
+          "answer": "SHALLOW APP – RUN ON LANDING",
+          "acceptedAnswers": [
+            "SHALLOW APP – RUN ON LANDING",
+            "RUN ON LANDING"
+          ],
+          "placeholder": "Tindakan q..."
+        },
+        {
+          "id": "sub_r",
+          "letter": "r",
+          "label": "After Landing (Engine)",
+          "answer": "Complete Eng Shutdown",
+          "acceptedAnswers": [
+            "Complete Eng Shutdown",
+            "Shutdown"
+          ],
+          "placeholder": "Tindakan r..."
+        },
+        {
+          "id": "sub_s",
+          "letter": "s",
+          "label": "After Landing (Helicopter)",
+          "answer": "Exit Helicopter",
+          "acceptedAnswers": [
+            "Exit Helicopter",
+            "Exit"
+          ],
+          "placeholder": "Tindakan s..."
+        }
+      ]
+    },
+    {
+      "id": "B412-EMER-008",
+      "aircraft": "BELL 412 EP",
+      "section": "EMERGENCY PROCEDURES",
+      "category": "Pedal Emergency",
+      "questionType": "fill-blank",
+      "question": "5. RIGHT PEDAL LOCKED FORWARD OR NEUTRAL (PROCEDURE)",
+      "answer": "b. ENG RPM – Maintain on the green | c. Set airspeed at or above 60 kts | d. Shallow to normal approach | e. 2 to 5 ft AGL – Slowly reduce THROTTLE (luruskan heading) | f. RUN ON LANDING",
+      "acceptedAnswers": [
+        "b. ENG RPM – Maintain on the green | c. Set airspeed at or above 60 kts | d. Shallow to normal approach | e. 2 to 5 ft AGL – Slowly reduce THROTTLE (luruskan heading) | f. RUN ON LANDING"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 14,
+      "points": 5,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "ENG RPM",
+          "answer": "ENG RPM – Maintain on the green",
+          "acceptedAnswers": [
+            "ENG RPM – Maintain on the green",
+            "Maintain on the green"
+          ],
+          "placeholder": "Tindakan b..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "Airspeed",
+          "answer": "Set airspeed at or above 60 kts",
+          "acceptedAnswers": [
+            "Set airspeed at or above 60 kts",
+            "at or above 60 kts",
+            "60 kts"
+          ],
+          "placeholder": "Tindakan c..."
+        },
+        {
+          "id": "sub_d",
+          "letter": "d",
+          "label": "Approach",
+          "answer": "Shallow to normal approach",
+          "acceptedAnswers": [
+            "Shallow to normal approach",
+            "shallow to normal"
+          ],
+          "placeholder": "Tindakan d..."
+        },
+        {
+          "id": "sub_e",
+          "letter": "e",
+          "label": "2 to 5 ft AGL",
+          "answer": "Slowly reduce THROTTLE (luruskan heading)",
+          "acceptedAnswers": [
+            "Slowly reduce THROTTLE (luruskan heading)",
+            "Slowly reduce THROTTLE"
+          ],
+          "placeholder": "Tindakan e..."
+        },
+        {
+          "id": "sub_f",
+          "letter": "f",
+          "label": "Landing",
+          "answer": "RUN ON LANDING",
+          "acceptedAnswers": [
+            "RUN ON LANDING",
+            "run on landing"
+          ],
+          "placeholder": "Tindakan f..."
+        }
+      ]
+    },
+    {
+      "id": "B412-EMER-009",
+      "aircraft": "BELL 412 EP",
+      "section": "EMERGENCY PROCEDURES",
+      "category": "Pedal Emergency",
+      "questionType": "fill-blank",
+      "question": "6. LEFT PEDAL LOCKED FORWARD (PROCEDURE)",
+      "answer": "a. Reduce Power | b. ENG RPM – Maintain on the green | c. Set airspeed at or above 60 kts | d. Normal to steep approach | e. 2 ft AGL – Apply COLLECTIVE as necessary (luruskan heading) | f. ZERO SPEED TOUCHDOWN",
+      "acceptedAnswers": [
+        "a. Reduce Power | b. ENG RPM – Maintain on the green | c. Set airspeed at or above 60 kts | d. Normal to steep approach | e. 2 ft AGL – Apply COLLECTIVE as necessary (luruskan heading) | f. ZERO SPEED TOUCHDOWN"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 14,
+      "points": 6,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "Power",
+          "answer": "Reduce Power",
+          "acceptedAnswers": [
+            "Reduce Power",
+            "reduce power"
+          ],
+          "placeholder": "Tindakan a..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "ENG RPM",
+          "answer": "ENG RPM – Maintain on the green",
+          "acceptedAnswers": [
+            "ENG RPM – Maintain on the green",
+            "Maintain on the green"
+          ],
+          "placeholder": "Tindakan b..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "Airspeed",
+          "answer": "Set airspeed at or above 60 kts",
+          "acceptedAnswers": [
+            "Set airspeed at or above 60 kts",
+            "at or above 60 kts",
+            "60 kts"
+          ],
+          "placeholder": "Tindakan c..."
+        },
+        {
+          "id": "sub_d",
+          "letter": "d",
+          "label": "Approach",
+          "answer": "Normal to steep approach",
+          "acceptedAnswers": [
+            "Normal to steep approach",
+            "normal to steep"
+          ],
+          "placeholder": "Tindakan d..."
+        },
+        {
+          "id": "sub_e",
+          "letter": "e",
+          "label": "2 ft AGL",
+          "answer": "Apply COLLECTIVE as necessary (luruskan heading)",
+          "acceptedAnswers": [
+            "Apply COLLECTIVE as necessary (luruskan heading)",
+            "Apply COLLECTIVE as necessary"
+          ],
+          "placeholder": "Tindakan e..."
+        },
+        {
+          "id": "sub_f",
+          "letter": "f",
+          "label": "Touchdown",
+          "answer": "ZERO SPEED TOUCHDOWN",
+          "acceptedAnswers": [
+            "ZERO SPEED TOUCHDOWN",
+            "Zero speed touchdown"
+          ],
+          "placeholder": "Tindakan f..."
+        }
+      ]
+    },
+    {
+      "id": "B412-EMER-010",
+      "aircraft": "BELL 412 EP",
+      "section": "EMERGENCY PROCEDURES",
+      "category": "Hydraulic Emergency",
+      "questionType": "fill-blank",
+      "question": "7. HYDRAULIC SYSTEM FAILURE (INDICATION)",
+      "answer": "a. NO 1 or NO 2 HYD C/L ILLUMINATE | b. Abnormal hyd press (low, high or fluctuating) | c. Possible high temp (affected system) | d. Increased pedal force (if Hyd System 1 failed)",
+      "acceptedAnswers": [
+        "a. NO 1 or NO 2 HYD C/L ILLUMINATE | b. Abnormal hyd press (low, high or fluctuating) | c. Possible high temp (affected system) | d. Increased pedal force (if Hyd System 1 failed)"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 15,
+      "points": 4,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_a",
+          "letter": "a",
+          "label": "Warning Light",
+          "answer": "NO 1 or NO 2 HYD C/L ILLUMINATE",
+          "acceptedAnswers": [
+            "NO 1 or NO 2 HYD C/L ILLUMINATE",
+            "ILLUMINATE"
+          ],
+          "placeholder": "Indikasi a..."
+        },
+        {
+          "id": "sub_b",
+          "letter": "b",
+          "label": "Hydraulic Pressure",
+          "answer": "Abnormal hyd press (low, high or fluctuating)",
+          "acceptedAnswers": [
+            "Abnormal hyd press (low, high or fluctuating)",
+            "Abnormal hyd press"
+          ],
+          "placeholder": "Indikasi b..."
+        },
+        {
+          "id": "sub_c",
+          "letter": "c",
+          "label": "Hydraulic Temp",
+          "answer": "Possible high temp (affected system)",
+          "acceptedAnswers": [
+            "Possible high temp (affected system)",
+            "Possible high temp"
+          ],
+          "placeholder": "Indikasi c..."
+        },
+        {
+          "id": "sub_d",
+          "letter": "d",
+          "label": "Pedal force",
+          "answer": "Increased pedal force (if Hyd System 1 failed)",
+          "acceptedAnswers": [
+            "Increased pedal force (if Hyd System 1 failed)",
+            "Increased pedal force"
+          ],
+          "placeholder": "Indikasi d..."
+        }
+      ]
+    },
+    {
+      "id": "B412-EMER-011",
+      "aircraft": "BELL 412 EP",
+      "section": "EMERGENCY PROCEDURES",
+      "category": "Hydraulic Emergency",
+      "questionType": "fill-blank",
+      "question": "7. HYDRAULIC SYSTEM FAILURE (PROCEDURE)",
+      "answer": "e. Affected system – IDENTIFY POSITIVELY | f. HYD SYS switch – OFF (affected system) | g. Set NII 100% | h. MASTER CAUTION – RESET | LAND AS SOON AS POSSIBLE",
+      "acceptedAnswers": [
+        "e. Affected system – IDENTIFY POSITIVELY | f. HYD SYS switch – OFF (affected system) | g. Set NII 100% | h. MASTER CAUTION – RESET | LAND AS SOON AS POSSIBLE"
+      ],
+      "unit": "",
+      "sourceDocument": "bold face bell 412 EP.pdf",
+      "sourcePage": 15,
+      "points": 4,
+      "verified": true,
+      "subQuestions": [
+        {
+          "id": "sub_e",
+          "letter": "e",
+          "label": "Affected system",
+          "answer": "Affected system – IDENTIFY POSITIVELY",
+          "acceptedAnswers": [
+            "Affected system – IDENTIFY POSITIVELY",
+            "IDENTIFY POSITIVELY"
+          ],
+          "placeholder": "Tindakan e..."
+        },
+        {
+          "id": "sub_f",
+          "letter": "f",
+          "label": "HYD SYS switch",
+          "answer": "HYD SYS switch – OFF (affected system)",
+          "acceptedAnswers": [
+            "HYD SYS switch – OFF (affected system)",
+            "OFF"
+          ],
+          "placeholder": "Tindakan f..."
+        },
+        {
+          "id": "sub_g",
+          "letter": "g",
+          "label": "NII",
+          "answer": "Set NII 100%",
+          "acceptedAnswers": [
+            "Set NII 100%",
+            "100%"
+          ],
+          "placeholder": "Tindakan g..."
+        },
+        {
+          "id": "sub_h",
+          "letter": "h",
+          "label": "MASTER CAUTION",
+          "answer": "MASTER CAUTION – RESET",
+          "acceptedAnswers": [
+            "MASTER CAUTION – RESET",
+            "RESET"
+          ],
+          "placeholder": "Tindakan h..."
+        }
+      ]
+    }
+  ]
+}

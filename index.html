@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Squadron Boldface Evaluation Suite — Platform Briefing, Ujian, Flashcard SRS, & Emergency Speed Drill Berbasis Dokumen Resmi AFM 8 Armada Penerbangan." />
+  <title>Squadron Boldface Suite — Tactical Aviation Evaluation</title>
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230d110f'/><rect x='4' y='4' width='56' height='56' rx='9' fill='none' stroke='%23d99b26' stroke-width='2.5'/><path d='M32 13L37 28L51 32L51 36L37 34L37 44L43 48L43 51L32 49L21 51L21 48L27 44L27 34L13 36L13 32L27 28Z' fill='%23f5b841'/></svg>" />
+  <meta name="theme-color" content="#0d110f" />
+
+  <!-- Tactical Briefing Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+
+  <!-- TACTICAL HEADER -->
+  <header class="app-header no-print">
+    <div class="header-container">
+      <div class="brand-wrapper" onclick="Navigation.navigateTo('home')" role="button" tabindex="0">
+        <div class="brand-logo-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L14.5 9.5L22 11.5V13.5L14.5 12.5V18L17.5 19.8V21.5L12 20.2L6.5 21.5V19.8L9.5 18V12.5L2 13.5V11.5L9.5 9.5L12 2Z" fill="currentColor" stroke="none"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <h1>SQUADRON BOLDFACE</h1>
+            <span class="live-status-pill"><span class="pulse-dot"></span> OPS V3.0</span>
+          </div>
+          <p>Tactical Flight Crew Standardization &amp; Briefing Suite</p>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <button class="nav-item active" data-nav-view="home">Briefing</button>
+        <button class="nav-item" data-nav-view="flashcard">Flashcard SRS</button>
+        <button class="nav-item" data-nav-view="drill">Speed Drill</button>
+        <button class="nav-item" data-nav-view="analytics">Readiness</button>
+        <button class="nav-item" data-nav-view="bank">Bank Soal</button>
+        <button class="nav-item" data-nav-view="history">Riwayat</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-action-btn" onclick="TacticalModes.openPalette()" title="Pencarian Cepat (Ctrl+K)" aria-label="Buka Command Palette">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <span class="kbd-hint">Ctrl+K</span>
+        </button>
+        <button type="button" class="icon-action-btn" onclick="TacticalModes.openSettingsModal()" title="Profil Penerbang, Pengaturan & Backup" aria-label="Profil dan Pengaturan">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          <span class="btn-text">Profil</span>
+        </button>
+        <button id="theme-toggle-btn" class="theme-toggle-btn" type="button" aria-label="Ganti Tema">
+          <span class="icon">☀</span> <span class="btn-text">Day</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <main class="main-content">
+
+    <!-- 1. HOME / SQUADRON BRIEFING VIEW -->
+    <section id="view-home">
+      <div class="hero-section">
+        <div class="hero-pill">
+          <span class="hero-beacon"></span>
+          <span>STANDARDIZED AFM · BOLD FACE · LIMITATIONS · EMERGENCY PROCEDURES</span>
+        </div>
+        <h1 class="hero-title">Squadron Flight Crew Briefing &amp; Evaluation</h1>
+        <p class="hero-subtitle">
+          Pusat latihan hafalan Bold Face, uji refleks prosedur darurat, simulasi CBT, dan lembar evaluasi cetak resmi untuk 8 armada sayap putar, sayap tetap, dan MALE UAV.
+        </p>
+
+        <!-- QUICK TACTICAL LAUNCH BAR -->
+        <div class="tactical-launch-bar">
+          <button type="button" class="btn btn-primary" onclick="Navigation.navigateTo('flashcard')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+            Mulai Flashcard SRS
+          </button>
+          <button type="button" class="btn btn-warning" onclick="Navigation.navigateTo('drill')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            Emergency Speed Drill
+          </button>
+          <button type="button" class="btn btn-secondary" onclick="Navigation.navigateTo('analytics')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+            Readiness &amp; Weak-Spot Radar
+          </button>
+        </div>
+
+        <!-- DASHBOARD STATS (4 cards with stat-info-col) -->
+        <div class="dashboard-stats-strip">
+          <div class="stat-card">
+            <div class="stat-icon-wrapper" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <div class="stat-info-col">
+              <div id="dash-total-questions" class="stat-val">479</div>
+              <div class="stat-desc">Bank Soal AFM</div>
+              <div class="stat-sub">8 Armada Terverifikasi</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon-wrapper" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <div class="stat-info-col">
+              <div id="dash-total-exams" class="stat-val">0</div>
+              <div class="stat-desc">Sesi Evaluasi</div>
+              <div class="stat-sub">Offline Ready (PWA)</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon-wrapper" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <div class="stat-info-col">
+              <div id="dash-avg-score" class="stat-val">0%</div>
+              <div class="stat-desc">Rata-rata Nilai</div>
+              <div class="stat-sub">Bisa Diatur di Profil</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon-wrapper" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7z"/></svg>
+            </div>
+            <div class="stat-info-col">
+              <div id="dash-pass-rate" class="stat-val">0%</div>
+              <div class="stat-desc">Tingkat Kelulusan</div>
+              <div class="stat-sub">Kualifikasi Kru Terbang</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FLEET TOOLBAR -->
+        <div class="fleet-toolbar-card">
+          <div class="fleet-filter-pills" id="fleet-filter-pills">
+            <button type="button" class="fleet-filter-pill active" data-fleet-filter="ALL" onclick="App.filterFleetCategory('ALL', this)">
+              Semua Armada <span class="pill-count" id="fleet-count-all">8</span>
+            </button>
+            <button type="button" class="fleet-filter-pill" data-fleet-filter="HELI" onclick="App.filterFleetCategory('HELI', this)">
+              Helikopter <span class="pill-count" id="fleet-count-heli">6</span>
+            </button>
+            <button type="button" class="fleet-filter-pill" data-fleet-filter="PLANE" onclick="App.filterFleetCategory('PLANE', this)">
+              Sayap Tetap <span class="pill-count" id="fleet-count-plane">1</span>
+            </button>
+            <button type="button" class="fleet-filter-pill" data-fleet-filter="UAV" onclick="App.filterFleetCategory('UAV', this)">
+              MALE UAV <span class="pill-count" id="fleet-count-uav">1</span>
+            </button>
+            <button type="button" class="fleet-filter-pill" data-fleet-filter="COMBAT" onclick="App.filterFleetCategory('COMBAT', this)">
+              Tempur / Serbu <span class="pill-count" id="fleet-count-combat">1</span>
+            </button>
+          </div>
+
+          <div class="fleet-search-box">
+            <span class="fleet-search-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            </span>
+            <input
+              type="text"
+              id="fleet-search-input"
+              class="fleet-search-input"
+              placeholder="Filter armada atau nomor dokumen AFM..."
+              oninput="App.onFleetSearch(event)"
+              autocomplete="off"
+            />
+            <button type="button" id="fleet-search-clear" class="fleet-search-clear" onclick="App.clearFleetSearch()" style="display: none;" title="Hapus pencarian">✕</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-heading-bar">
+        <div>
+          <h2>Katalog Armada &amp; Status Kesiapan</h2>
+          <p class="section-subheading">Pilih alutsista untuk simulasi CBT, Lembar Bold Face asli, Flashcard SRS, atau Speed Drill</p>
+        </div>
+      </div>
+
+      <div id="aircraft-card-grid" class="aircraft-grid"></div>
+      <div id="aircraft-empty-search" class="aircraft-empty-search" style="display: none;">
+        <h3>Tidak ada armada yang cocok</h3>
+        <p>Coba kata kunci lain atau pilih filter "Semua Armada".</p>
+        <button class="btn btn-secondary btn-sm" onclick="App.clearFleetSearch()">Reset Pencarian</button>
+      </div>
+    </section>
+
+    <!-- 2. SETUP VIEW -->
+    <section id="view-setup" hidden>
+      <div class="setup-container">
+        <div class="setup-header">
+          <div class="badge-row" style="margin-bottom: 8px;">
+            <span id="setup-aircraft-doc" class="badge badge-accent">Doc</span>
+          </div>
+          <h2 id="setup-aircraft-title">Setup Ujian Pesawat</h2>
+          <p id="setup-aircraft-desc" class="text-secondary">Pilih kategori dan mode pengerjaan</p>
+        </div>
+
+        <div class="setup-block">
+          <div class="setup-block-title" style="display: flex; justify-content: space-between;">
+            <span>Kategori Materi</span>
+            <span id="setup-selected-count" class="badge badge-subtle">0 Soal</span>
+          </div>
+          <div id="setup-categories-list" class="category-chips-wrapper"></div>
+        </div>
+
+        <div class="setup-block">
+          <div class="setup-block-title">Pilih Mode Pengerjaan</div>
+          <div class="mode-toggle-group">
+            <label class="mode-radio-label">
+              <input type="radio" name="exam-mode" value="exam" checked />
+              <span class="mode-radio-title">Mode Ujian CBT (Per Soal)</span>
+              <span class="mode-radio-sub">Simulasi ujian resmi 1 per 1 dengan timer tanpa kunci jawaban</span>
+            </label>
+            <label class="mode-radio-label">
+              <input type="radio" name="exam-mode" value="practice" />
+              <span class="mode-radio-title">Mode Latihan Interaktif</span>
+              <span class="mode-radio-sub">Periksa jawaban seketika dan buka kunci dokumen sumber</span>
+            </label>
+            <label class="mode-radio-label">
+              <input type="radio" name="exam-mode" value="boldface" />
+              <span class="mode-radio-title">Lembar Dokumen Bold Face Asli</span>
+              <span class="mode-radio-sub">Format lembar asli (termasuk tabel ANKA), isi langsung &amp; koreksi instan</span>
+            </label>
+            <label class="mode-radio-label">
+              <input type="radio" name="exam-mode" value="manual" />
+              <span class="mode-radio-title">Lembar Cetak Formal (Print / PDF)</span>
+              <span class="mode-radio-sub">Kertas putih formal titik-titik siap cetak dengan header identitas kru</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="setup-block">
+          <div class="setup-block-title">Opsi &amp; Batasan Waktu</div>
+          <div class="setup-options-grid">
+            <div class="option-group">
+              <label for="setup-timer-select">Batas Waktu Pengerjaan:</label>
+              <select id="setup-timer-select" class="select-control">
+                <option value="0">Tanpa Batas Waktu</option>
+                <option value="15">15 Menit</option>
+                <option value="30" selected>30 Menit</option>
+                <option value="45">45 Menit</option>
+                <option value="60">60 Menit</option>
+                <option value="90">90 Menit</option>
+              </select>
+            </div>
+            <div class="option-group">
+              <label for="setup-limit-select">Jumlah Soal:</label>
+              <select id="setup-limit-select" class="select-control">
+                <option value="0">Semua Soal Kategori Terpilih</option>
+                <option value="10">10 Soal Acak</option>
+                <option value="20">20 Soal Acak</option>
+                <option value="50">50 Soal Acak</option>
+              </select>
+            </div>
+            <div class="option-group" style="justify-content: flex-end;">
+              <label class="category-chip" style="cursor: pointer; padding: 12px;">
+                <input type="checkbox" id="setup-shuffle-toggle" />
+                <span>Acak Urutan Soal</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="setup-footer">
+          <button class="btn btn-secondary" onclick="Navigation.navigateTo('home')">← Kembali ke Briefing</button>
+          <button class="btn btn-primary btn-lg" onclick="App.startExamFromSetup()">Mulai Evaluasi →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXAM VIEW -->
+    <section id="view-exam" hidden>
+      <div class="exam-layout">
+        <div class="exam-main-panel">
+          <div class="exam-progress-bar-container" title="Kemajuan Ujian">
+            <div id="exam-progress-bar-fill" class="exam-progress-bar-fill" style="width: 0%;"></div>
+          </div>
+
+          <div class="exam-status-bar">
+            <div class="exam-meta-pills">
+              <span id="exam-aircraft-badge" class="badge badge-accent">AIRCRAFT</span>
+              <span id="exam-mode-badge" class="badge badge-subtle">Mode Ujian</span>
+              <span id="exam-counter" class="badge badge-subtle">Soal 1 / 50</span>
+            </div>
+            <div id="exam-timer-badge" class="timer-badge">00:00</div>
+          </div>
+
+          <div class="question-container">
+            <div id="exam-q-section" class="badge badge-subtle" style="margin-bottom: 6px;">SECTION</div>
+            <div id="exam-q-category" class="question-category-tag">CATEGORY</div>
+            <div id="exam-q-text" class="question-text-box">Loading question...</div>
+
+            <div class="answer-input-zone" id="exam-answer-zone">
+              <div class="aviation-input-group" id="single-input-group">
+                <input
+                  type="text"
+                  id="exam-answer-input"
+                  class="text-answer-input"
+                  placeholder="Ketik jawaban di sini..."
+                  autocomplete="off"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  oninput="App.onAnswerInput(event)"
+                  onkeydown="App.onAnswerKeyDown(event)"
+                />
+                <span id="exam-q-unit" class="input-unit-indicator"></span>
+              </div>
+              <div id="multi-input-grid" class="multi-sub-grid" style="display: none;"></div>
+              <div id="exam-table-input-zone" class="exam-table-input-zone" style="display: none;"></div>
+
+              <div class="keyboard-hints-strip">
+                <span class="hint-item"><kbd class="kb-key">Enter</kbd> Simpan &amp; Lanjut</span>
+                <span class="hint-item"><kbd class="kb-key">Alt</kbd> + <kbd class="kb-key">←/→</kbd> Navigasi</span>
+                <span class="hint-item"><kbd class="kb-key">Alt</kbd> + <kbd class="kb-key">F</kbd> Tandai Ragu</span>
+              </div>
+            </div>
+
+            <div id="exam-practice-box" class="practice-box" hidden>
+              <div class="practice-buttons">
+                <button class="btn btn-secondary btn-sm" onclick="App.checkCurrentQuestion()">Periksa Jawaban</button>
+                <button class="btn btn-secondary btn-sm" onclick="App.revealCurrentQuestion()">Lihat Kunci</button>
+              </div>
+              <div id="practice-feedback-text" class="practice-feedback"></div>
+            </div>
+          </div>
+
+          <div class="exam-nav-toolbar">
+            <button id="exam-prev-btn" class="btn btn-secondary" onclick="ExamEngine.prevQuestion()">← Sebelumnya</button>
+            <button id="exam-flag-btn" class="btn btn-secondary" onclick="App.toggleCurrentFlag()">Tandai Ragu</button>
+            <button id="exam-next-btn" class="btn btn-primary" onclick="ExamEngine.nextQuestion()">Selanjutnya →</button>
+          </div>
+        </div>
+
+        <aside class="exam-sidebar">
+          <div class="sidebar-title">Navigator Soal</div>
+          <div id="exam-navigator-grid" class="navigator-grid"></div>
+          <div class="legend-row">
+            <span><strong style="color:var(--success)">●</strong> Terjawab</span>
+            <span><strong style="color:var(--warning)">●</strong> Ragu</span>
+            <span><strong style="color:var(--text-muted)">●</strong> Kosong</span>
+          </div>
+          <div style="margin-top: 24px;">
+            <button class="btn btn-danger" style="width: 100%; justify-content: center;" onclick="App.promptSubmitExam()">
+              Kumpulkan Ujian
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. RESULTS VIEW -->
+    <section id="view-result" hidden>
+      <div class="result-header-card">
+        <div class="badge badge-accent" id="res-aircraft-name" style="margin-bottom: 12px;">AIRCRAFT</div>
+        <div class="score-circle-wrapper">
+          <div id="res-score-value" class="score-large-text">0%</div>
+        </div>
+        <div id="res-status-badge" class="status-badge status-pass">LULUS</div>
+
+        <div class="results-metrics-grid">
+          <div class="res-metric-item">
+            <span id="res-correct-count" class="res-metric-val" style="color:var(--success)">0</span>
+            <span class="res-metric-lbl">Benar</span>
+          </div>
+          <div class="res-metric-item">
+            <span id="res-wrong-count" class="res-metric-val" style="color:var(--danger)">0</span>
+            <span class="res-metric-lbl">Salah</span>
+          </div>
+          <div class="res-metric-item">
+            <span id="res-empty-count" class="res-metric-val" style="color:var(--text-muted)">0</span>
+            <span class="res-metric-lbl">Kosong</span>
+          </div>
+          <div class="res-metric-item">
+            <span id="res-time-taken" class="res-metric-val">00:00</span>
+            <span class="res-metric-lbl">Durasi</span>
+          </div>
+        </div>
+
+        <div style="display: flex; justify-content: center; gap: 10px; margin-top: 28px; flex-wrap: wrap;">
+          <button class="btn btn-warning" onclick="App.retakeWrongOnly()">Ulangi Soal yang Salah</button>
+          <button class="btn btn-primary" onclick="App.printCertificate()">Cetak Sertifikat Evaluasi</button>
+          <button class="btn btn-secondary" onclick="window.print()">Cetak Rincian</button>
+          <button class="btn btn-secondary" onclick="App.exportResultCSV()">Ekspor CSV</button>
+          <button class="btn btn-secondary" onclick="Navigation.navigateTo('analytics')">Lihat Readiness</button>
+        </div>
+      </div>
+
+      <div class="categories-analysis-card">
+        <h3 style="font-size: 1.15rem; font-weight: 800; margin-bottom: 20px;">Rincian Penguasaan Per Kategori</h3>
+        <div id="res-category-breakdown"></div>
+      </div>
+
+      <div class="review-section">
+        <div class="section-heading-bar">
+          <h3>Pembahasan &amp; Kunci Jawaban Resmi</h3>
+          <div class="review-filter-bar">
+            <button class="filter-pill active" onclick="App.filterReview('all', this)">Semua</button>
+            <button class="filter-pill" onclick="App.filterReview('wrong', this)">Salah</button>
+            <button class="filter-pill" onclick="App.filterReview('empty', this)">Kosong</button>
+            <button class="filter-pill" onclick="App.filterReview('correct', this)">Benar</button>
+          </div>
+        </div>
+        <div id="res-question-review-list"></div>
+      </div>
+    </section>
+
+    <!-- 5. BOLD FACE & PAPER SHEET VIEW -->
+    <section id="view-paper" hidden>
+      <div class="boldface-app-shell">
+        <aside class="boldface-sidebar no-print">
+          <div class="bf-sidebar-logo">
+            <div class="bf-logo-icon">BF</div>
+            <div>
+              <h3 id="bf-aircraft-title">PESAWAT</h3>
+              <p id="bf-doc-sub" class="bf-doc-sub">Dokumen Resmi</p>
+            </div>
+          </div>
+
+          <div class="bf-panel-heading">Navigasi Modul / Bagian</div>
+          <div id="bf-tabs-list" class="bf-tabs-list" role="tablist"></div>
+
+          <div class="bf-panel-heading">Mode &amp; Aksi</div>
+          <div class="bf-actions-box">
+            <div class="bf-mode-switch">
+              <button type="button" id="bf-mode-btn-practice" class="bf-mode-btn active" onclick="App.setBoldFaceSubMode('practice')">Latihan</button>
+              <button type="button" id="bf-mode-btn-exam" class="bf-mode-btn" onclick="App.setBoldFaceSubMode('exam')">Ujian</button>
+            </div>
+            <button type="button" class="btn btn-primary" style="width: 100%; justify-content: center;" onclick="App.checkBoldFaceAnswers()">Koreksi Jawaban</button>
+            <button type="button" id="bf-toggle-keys-btn" class="btn btn-secondary" style="width: 100%; justify-content: center;" onclick="App.toggleBoldFaceKeys()">Tampilkan Kunci</button>
+            <button type="button" class="btn btn-danger btn-sm" style="width: 100%; justify-content: center;" onclick="App.resetBoldFaceSheet()">Ulangi Lembar</button>
+            <button type="button" class="btn btn-secondary btn-sm" style="width: 100%; justify-content: center;" onclick="window.print()">Cetak PDF / Print</button>
+            <button type="button" class="btn btn-secondary btn-sm" style="width: 100%; justify-content: center;" onclick="Navigation.navigateTo('home')">← Kembali ke Briefing</button>
+          </div>
+
+          <div id="bf-stats-panel" class="bf-stats-panel">
+            <h4>Statistik Hasil</h4>
+            <div class="bf-stat-row"><span>Benar</span><strong id="bf-stat-benar" style="color:var(--success)">0</strong></div>
+            <div class="bf-stat-row"><span>Salah</span><strong id="bf-stat-salah" style="color:var(--danger)">0</strong></div>
+            <div class="bf-stat-row"><span>Kosong</span><strong id="bf-stat-kosong" style="color:var(--text-muted)">0</strong></div>
+            <div class="bf-stat-row total"><span>Nilai</span><strong id="bf-stat-nilai">0%</strong></div>
+            <div id="bf-stat-badge" class="bf-stat-badge">BELUM DIKOREKSI</div>
+          </div>
+        </aside>
+
+        <main class="boldface-main-content">
+          <div class="paper-sheet-container" id="paper-sheet-document">
+            <div class="paper-header">
+              <span class="paper-watermark-tag no-print">OFFICIAL BOLD FACE EVALUATION</span>
+              <h1 id="paper-aircraft-title">LEMBAR UJIAN BOLD FACE</h1>
+              <p id="paper-source-doc" style="font-size: 0.9rem; color: #444; margin-top: 4px;">Dokumen Acuan Resmi</p>
+            </div>
+
+            <table class="paper-candidate-table">
+              <tr>
+                <td style="width: 130px;">NAMA</td>
+                <td style="width: 15px;">:</td>
+                <td style="border-bottom: 1px dotted #000;"><input type="text" id="paper-cand-name" class="paper-cand-input" placeholder="Nama Peserta..." /></td>
+                <td style="width: 110px; padding-left: 20px;">TANGGAL</td>
+                <td style="width: 15px;">:</td>
+                <td style="border-bottom: 1px dotted #000;"><input type="text" id="paper-cand-date" class="paper-cand-input" placeholder="DD/MM/YYYY" /></td>
+              </tr>
+              <tr>
+                <td>PANGKAT/NRP</td>
+                <td>:</td>
+                <td style="border-bottom: 1px dotted #000;"><input type="text" id="paper-cand-nrp" class="paper-cand-input" placeholder="Pangkat / NRP..." /></td>
+                <td style="padding-left: 20px;">JABATAN</td>
+                <td>:</td>
+                <td style="border-bottom: 1px dotted #000;"><input type="text" id="paper-cand-jabatan" class="paper-cand-input" placeholder="Jabatan..." /></td>
+              </tr>
+              <tr>
+                <td>KUALIFIKASI</td>
+                <td>:</td>
+                <td style="border-bottom: 1px dotted #000;"><input type="text" id="paper-cand-kualifikasi" class="paper-cand-input" placeholder="Kualifikasi..." /></td>
+                <td style="padding-left: 20px;">NILAI</td>
+                <td>:</td>
+                <td style="border-bottom: 1px dotted #000;"><strong id="paper-cand-score" style="font-size: 1.15rem; color: #0d2238;">-</strong></td>
+              </tr>
+            </table>
+
+            <div id="paper-sheet-content"></div>
+          </div>
+        </main>
+      </div>
+    </section>
+
+    <!-- 6. QUESTION BANK VIEW -->
+    <section id="view-bank" hidden>
+      <div class="bank-container">
+        <div class="section-heading-bar">
+          <div>
+            <h2>Katalog Bank Soal AFM Lengkap</h2>
+            <p class="text-secondary">Pencarian dan verifikasi parameter teknis seluruh armada (<span id="bank-total-count">0</span> soal)</p>
+          </div>
+          <div style="display: flex; gap: 8px;">
+            <button class="btn btn-secondary btn-sm" onclick="App.exportBankJSON()">Ekspor JSON</button>
+          </div>
+        </div>
+
+        <div class="bank-filter-row">
+          <input
+            type="text"
+            id="bank-search-input"
+            class="bank-search-input"
+            placeholder="Cari pertanyaan, angka, satuan, atau prosedur..."
+            oninput="App.renderBankFiltered()"
+          />
+          <select id="bank-aircraft-filter" class="select-control" onchange="App.renderBankFiltered()">
+            <option value="ALL">Semua Pesawat (8 Armada - 479 Soal)</option>
+            <option value="AH-64E">AH-64E APACHE (76 Soal)</option>
+            <option value="ANKA MALE UAV">ANKA MALE UAV (132 Soal)</option>
+            <option value="BELL 412 EP">BELL 412 EP (122 Soal)</option>
+            <option value="BO-105">BO-105 (79 Soal)</option>
+            <option value="CASA 212-200">CASA 212-200 (9 Soal Multi-Item)</option>
+            <option value="FENNEC AS550">FENNEC AS550 (15 Soal Multi-Item)</option>
+            <option value="MI-17V5">MI-17V5 (25 Soal)</option>
+            <option value="SIKORSKY S-300C">SIKORSKY S-300C (21 Soal)</option>
+          </select>
+        </div>
+
+        <div class="bank-table-wrapper">
+          <table class="bank-table">
+            <thead>
+              <tr>
+                <th style="width: 40px;">No</th>
+                <th style="width: 120px;">Pesawat</th>
+                <th style="width: 160px;">Kategori</th>
+                <th>Pertanyaan</th>
+                <th style="width: 180px;">Kunci Jawaban</th>
+                <th style="width: 80px;">Satuan</th>
+                <th style="width: 160px;">Sumber</th>
+              </tr>
+            </thead>
+            <tbody id="bank-questions-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. HISTORY VIEW -->
+    <section id="view-history" hidden>
+      <div class="section-heading-bar">
+        <div>
+          <h2>Riwayat Evaluasi Kru Terbang</h2>
+          <p class="text-secondary">Catatan seluruh sesi ujian yang tersimpan secara lokal di perangkat ini</p>
+        </div>
+      </div>
+      <div id="history-records-container"></div>
+    </section>
+
+    <!-- 8. FLASHCARD SRS VIEW (NEW) -->
+    <section id="view-flashcard" hidden>
+      <div class="tactical-view-shell">
+        <div class="section-heading-bar">
+          <div>
+            <h2>Flashcard &amp; Spaced Repetition (SRS)</h2>
+            <p class="text-secondary">Bangun muscle memory Bold Face &amp; Limitations dengan penjadwalan Leitner Box (Box 0–4)</p>
+          </div>
+          <div class="fc-header-badges">
+            <span id="fc-progress-pill" class="badge badge-accent">0 KARTU</span>
+            <span id="fc-session-stats" class="badge badge-subtle">Sesi ini: 0 direview</span>
+          </div>
+        </div>
+
+        <div class="tactical-filter-bar">
+          <select id="fc-aircraft-select" class="select-control" onchange="TacticalModes.loadFlashcards(this.value, null)">
+            <option value="ALL">Semua Armada (8 Pesawat)</option>
+            <option value="AH-64E">AH-64E APACHE</option>
+            <option value="ANKA MALE UAV">ANKA MALE UAV</option>
+            <option value="BELL 412 EP">BELL 412 EP</option>
+            <option value="BO-105">BO-105</option>
+            <option value="CASA 212-200">CASA 212-200</option>
+            <option value="FENNEC AS550">FENNEC AS550</option>
+            <option value="MI-17V5">MI-17V5</option>
+            <option value="SIKORSKY S-300C">SIKORSKY S-300C</option>
+          </select>
+          <select id="fc-filter-select" class="select-control" onchange="TacticalModes.loadFlashcards(null, this.value)">
+            <option value="due">Jatuh Tempo &amp; Belum Hafal (Rekomendasi)</option>
+            <option value="weak">Hanya Titik Lemah (Pernah Salah)</option>
+            <option value="all">Semua Kartu Armada</option>
+          </select>
+        </div>
+
+        <div id="fc-stage" class="fc-stage"></div>
+      </div>
+    </section>
+
+    <!-- 9. EMERGENCY SPEED DRILL VIEW (NEW) -->
+    <section id="view-drill" hidden>
+      <div class="tactical-view-shell">
+        <div class="section-heading-bar">
+          <div>
+            <h2>Emergency Speed Drill (Reflex Timer)</h2>
+            <p class="text-secondary">Uji kecepatan respons dan ketepatan angka batasan kritis dalam hitungan detik</p>
+          </div>
+        </div>
+
+        <div id="drill-setup-panel" class="briefing-panel">
+          <div class="setup-options-grid">
+            <div class="option-group">
+              <label for="drill-aircraft-select">Target Armada:</label>
+              <select id="drill-aircraft-select" class="select-control">
+                <option value="ALL">Semua Armada (Campuran)</option>
+                <option value="AH-64E">AH-64E APACHE</option>
+                <option value="ANKA MALE UAV">ANKA MALE UAV</option>
+                <option value="BELL 412 EP">BELL 412 EP</option>
+                <option value="BO-105">BO-105</option>
+                <option value="MI-17V5">MI-17V5</option>
+                <option value="SIKORSKY S-300C">SIKORSKY S-300C</option>
+              </select>
+            </div>
+            <div class="option-group">
+              <label for="drill-seconds-select">Waktu Per Soal:</label>
+              <select id="drill-seconds-select" class="select-control">
+                <option value="8">8 Detik (Ekstrem)</option>
+                <option value="12" selected>12 Detik (Standar Taktis)</option>
+                <option value="15">15 Detik (Normal)</option>
+                <option value="20">20 Detik (Santai)</option>
+              </select>
+            </div>
+            <div class="option-group">
+              <label for="drill-count-select">Jumlah Ronde:</label>
+              <select id="drill-count-select" class="select-control">
+                <option value="10" selected>10 Soal</option>
+                <option value="15">15 Soal</option>
+                <option value="20">20 Soal</option>
+              </select>
+            </div>
+          </div>
+          <div style="margin-top: 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+            <label class="category-chip" style="cursor: pointer;">
+              <input type="checkbox" id="drill-emergency-only" />
+              <span>Prioritaskan Emergency &amp; Prosedur Darurat</span>
+            </label>
+            <button class="btn btn-warning btn-lg" onclick="TacticalModes.startDrill()">Mulai Speed Drill →</button>
+          </div>
+        </div>
+
+        <div id="drill-arena-panel" class="briefing-panel" hidden>
+          <div class="drill-hud-bar">
+            <span id="drill-counter" class="badge badge-accent">DRILL 1 / 10</span>
+            <span id="drill-aircraft-tag" class="badge badge-subtle">ARMADA</span>
+            <span id="drill-streak" class="badge badge-subtle">STREAK: 0</span>
+            <span id="drill-timer-text" class="drill-timer-readout">12.0s</span>
+          </div>
+          <div class="drill-timer-track">
+            <div id="drill-timer-fill" class="drill-timer-fill" style="width: 100%;"></div>
+          </div>
+          <div id="drill-category-tag" class="question-category-tag" style="margin-top: 18px;">CATEGORY</div>
+          <div id="drill-question-text" class="question-text-box">Memuat soal drill...</div>
+          <div id="drill-unit-hint" class="text-secondary" style="margin-bottom: 10px; font-family: var(--font-mono); font-size: 0.85rem;"></div>
+          <div class="drill-input-row">
+            <input
+              type="text"
+              id="drill-answer-input"
+              class="text-answer-input"
+              placeholder="Ketik jawaban cepat lalu tekan Enter..."
+              autocomplete="off"
+              spellcheck="false"
+              onkeydown="if(event.key==='Enter'){event.preventDefault();TacticalModes.submitDrillAnswer();}"
+            />
+            <button class="btn btn-primary" onclick="TacticalModes.submitDrillAnswer()">Kirim</button>
+          </div>
+          <div id="drill-feedback" class="drill-feedback"></div>
+        </div>
+
+        <div id="drill-summary-panel" class="briefing-panel" hidden></div>
+      </div>
+    </section>
+
+    <!-- 10. READINESS ANALYTICS VIEW (NEW) -->
+    <section id="view-analytics" hidden>
+      <div class="tactical-view-shell">
+        <div class="section-heading-bar">
+          <div>
+            <h2>Squadron Readiness &amp; Weak-Spot Radar</h2>
+            <p class="text-secondary">Pantau tingkat kesiapan per armada, tren nilai ujian, dan antrean soal yang perlu diperkuat</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="TacticalModes.openSettingsModal()">Backup / Restore Data</button>
+        </div>
+        <div id="analytics-dashboard"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- COMMAND PALETTE MODAL (Ctrl+K) -->
+  <div id="cmd-palette-modal" class="tactical-modal-backdrop no-print" hidden onclick="if(event.target===this)TacticalModes.closePalette()">
+    <div class="tactical-modal palette-modal" role="dialog" aria-modal="true" aria-label="Pencarian Cepat">
+      <div class="palette-input-wrap">
+        <input
+          type="text"
+          id="cmd-palette-input"
+          class="palette-input"
+          placeholder="Cari armada, mode latihan, atau kata kunci di 479 soal..."
+          oninput="TacticalModes.renderPaletteResults(this.value)"
+          autocomplete="off"
+        />
+        <kbd class="kb-key">ESC</kbd>
+      </div>
+      <div id="cmd-palette-results" class="palette-results"></div>
+    </div>
+  </div>
+
+  <!-- PILOT PROFILE, SETTINGS & BACKUP MODAL -->
+  <div id="settings-modal" class="tactical-modal-backdrop no-print" hidden onclick="if(event.target===this)TacticalModes.closeSettingsModal()">
+    <div class="tactical-modal settings-modal" role="dialog" aria-modal="true" aria-label="Profil Penerbang dan Pengaturan">
+      <div class="modal-header-row">
+        <h3>Profil Penerbang &amp; Pengaturan Suite</h3>
+        <button type="button" class="btn btn-secondary btn-sm" onclick="TacticalModes.closeSettingsModal()">✕</button>
+      </div>
+
+      <div class="modal-section-title">Identitas Kru (Auto-isi Lembar Bold Face &amp; Sertifikat)</div>
+      <div class="modal-form-grid">
+        <label><span>Nama Lengkap</span><input type="text" id="prof-name" class="text-answer-input sm" placeholder="Contoh: Lettu Cpn Budi Santoso" /></label>
+        <label><span>Pangkat / NRP</span><input type="text" id="prof-nrp" class="text-answer-input sm" placeholder="Pangkat / NRP" /></label>
+        <label><span>Jabatan</span><input type="text" id="prof-jabatan" class="text-answer-input sm" placeholder="Pilot / Co-Pilot / Operator" /></label>
+        <label><span>Kualifikasi</span><input type="text" id="prof-kualifikasi" class="text-answer-input sm" placeholder="CAP / PIC / Instructor" /></label>
+        <label style="grid-column: 1 / -1;"><span>Skuadron / Satuan</span><input type="text" id="prof-squadron" class="text-answer-input sm" placeholder="Skadron / Satuan Penerbangan" /></label>
+      </div>
+
+      <div class="modal-section-title" style="margin-top: 18px;">Standar Evaluasi &amp; Audio</div>
+      <div class="modal-form-grid">
+        <label>
+          <span>Standar Kelulusan (Passing Score)</span>
+          <select id="set-passing-score" class="select-control">
+            <option value="70">70% (Latihan Dasar)</option>
+            <option value="75">75% (Standar Umum)</option>
+            <option value="80">80% (Standar Operasional)</option>
+            <option value="90">90% (Tinggi)</option>
+            <option value="100">100% (Wajib Mutlak Bold Face)</option>
+          </select>
+        </label>
+        <label>
+          <span>Durasi Default Speed Drill</span>
+          <select id="set-drill-seconds" class="select-control">
+            <option value="8">8 Detik</option>
+            <option value="12">12 Detik</option>
+            <option value="15">15 Detik</option>
+            <option value="20">20 Detik</option>
+          </select>
+        </label>
+      </div>
+      <label class="category-chip" style="margin-top: 12px; cursor: pointer;">
+        <input type="checkbox" id="set-sound-effects" checked />
+        <span>Aktifkan Tactical Cockpit Audio Tone (Benar / Salah / Lulus)</span>
+      </label>
+
+      <div class="modal-section-title" style="margin-top: 18px;">Backup &amp; Restore Data Perangkat</div>
+      <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+        <button type="button" class="btn btn-secondary btn-sm" onclick="TacticalModes.exportBackup()">Unduh Backup JSON</button>
+        <button type="button" class="btn btn-secondary btn-sm" onclick="TacticalModes.triggerImportBackup()">Pulihkan dari JSON</button>
+        <input type="file" id="backup-file-input" accept="application/json" hidden onchange="TacticalModes.onImportBackupFile(event)" />
+      </div>
+
+      <div class="modal-footer-row">
+        <button type="button" class="btn btn-secondary" onclick="TacticalModes.closeSettingsModal()">Batal</button>
+        <button type="button" class="btn btn-primary" onclick="TacticalModes.saveSettingsModal()">Simpan Perubahan</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRINTABLE CERTIFICATE CONTAINER -->
+  <div id="printable-certificate" class="printable-certificate"></div>
+
+  <!-- TOAST CONTAINER -->
+  <div id="toast-container" class="no-print"></div>
+
+  <!-- APPLICATION JAVASCRIPT MODULES -->
+  <script src="./assets/js/storage.js"></script>
+  <script src="./assets/js/audio.js"></script>
+  <script src="./assets/js/grading.js"></script>
+  <script src="./assets/js/question-loader.js"></script>
+  <script src="./assets/js/exam-engine.js"></script>
+  <script src="./assets/js/navigation.js"></script>
+  <script src="./assets/js/anka-renderer.js"></script>
+  <script src="./assets/js/tactical-modes.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

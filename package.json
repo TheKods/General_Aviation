@@ -1,0 +1,22 @@
+{
+  "name": "squadron-boldface-suite",
+  "version": "3.0.0",
+  "description": "Military Squadron Briefing Edition — Bold Face, Limitations, Emergency Speed Drill, Flashcard SRS & Readiness Analytics for 8 Aviation Fleets",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "test": "node tests/test_suite.js && node tests/test_engine.js && node tests/test_layout_inspect.js && node tests/test_anka_boldface.js && node tests/test_tactical_features.js",
+    "build:data": "python scripts/generate_all_data.py"
+  },
+  "keywords": [
+    "aviation",
+    "flight-training",
+    "bold-face",
+    "emergency-procedures",
+    "spaced-repetition",
+    "pwa",
+    "flight-crew",
+    "afm"
+  ],
+  "license": "MIT"
+}
